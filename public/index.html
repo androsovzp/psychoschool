@@ -4,27 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Школа психологічного консультування | Авторський курс</title>
+    <title>Психологічне консультування: від теорії до впевненої практики | Авторський курс</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="/logo.svg">
 
     <!-- SEO Core -->
     <meta name="description"
-        content="Авторський 6-місячний курс психологічного консультування онлайн. Від теорії до впевненої приватної практики. Старт 6 травня. ШІ-тренажер + сертифікат.">
+        content="Авторський 6-місячний курс психологічного консультування Валерія Андросова. Інтегративний підхід (КПТ, Схема-терапія, DBT, ACT), 31 модуль, живі Zoom-сесії, ШІ-тренажер 24/7 та сертифікат.">
     <link rel="canonical" href="https://psycho-school.vercel.app/">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Валерій Андросов">
 
-    <!-- OpenGraph (Telegram / Facebook link preview) -->
+    <!-- OpenGraph (Telegram / Facebook preview) -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:url" content="https://psycho-school.vercel.app/">
-    <meta property="og:title" content="Школа психологічного консультування | Авторський курс">
+    <meta property="og:title" content="Психологічне консультування: від теорії до впевненої практики">
     <meta property="og:description"
-        content="6 місяців інтенсиву — від основ до приватної практики. Zoom, записи, ШІ-тренажер, сертифікат. Старт 6 травня.">
+        content="6 місяців інтенсиву: 31 модуль, робота з реальними клієнтськими запитами, протоколи DSM-5/МКХ-11, практика у Zoom-трійках та ШІ-тренажер 24/7. Старт 14 вересня.">
     <meta property="og:image" content="https://psycho-school.vercel.app/cover.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -32,9 +32,9 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Школа психологічного консультування | Авторський курс">
+    <meta name="twitter:title" content="Психологічне консультування: від теорії до впевненої практики">
     <meta name="twitter:description"
-        content="6 місяців інтенсиву — від основ до приватної практики. Zoom, записи, ШІ-тренажер, сертифікат. Старт 6 травня.">
+        content="6 місяців інтенсиву: 31 модуль, інтегративний підхід, Zoom-сесії, ШІ-тренажер 24/7, сертифікат.">
     <meta name="twitter:image" content="https://psycho-school.vercel.app/cover.png">
 
     <style>
@@ -58,28 +58,28 @@
         }
 
         .glass-card {
-            background: rgba(255, 255, 255, 0.9);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(0, 0, 0, 0.06);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
         }
 
         .hero-gradient {
-            background: radial-gradient(circle at top right, #FFEF00 0%, transparent 40%),
-                radial-gradient(circle at bottom left, #f3f4f6 0%, transparent 40%);
+            background: radial-gradient(circle at 85% 15%, rgba(255, 239, 0, 0.28) 0%, transparent 45%),
+                radial-gradient(circle at 10% 85%, rgba(243, 244, 246, 0.9) 0%, transparent 50%);
         }
 
         .ai-glow {
-            box-shadow: 0 0 30px rgba(255, 239, 0, 0.3);
+            box-shadow: 0 10px 40px rgba(255, 239, 0, 0.35);
         }
 
         .btn-hover {
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .btn-hover:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
         }
 
         /* Scrollbar */
@@ -88,7 +88,7 @@
         }
 
         ::-webkit-scrollbar-track {
-            background: #f1f1f1;
+            background: #f8f9fa;
         }
 
         ::-webkit-scrollbar-thumb {
@@ -98,7 +98,7 @@
 
         /* Mobile menu transition */
         #mobile-menu {
-            transition: max-height 0.32s ease-in-out;
+            transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         /* Menu bar animation */
@@ -108,17 +108,18 @@
 
         /* FAQ accordion */
         .faq-body {
-            transition: max-height 0.32s ease-in-out;
+            transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         /* AI Chat demo */
         .role-tab {
-            transition: all 0.2s ease;
+            transition: all 0.25s ease;
         }
 
         .role-tab.active {
             background: #1a1a1a;
             color: #fff;
+            border-color: #1a1a1a;
         }
 
         .role-tab.active .role-tab-icon {
@@ -138,15 +139,8 @@
         }
 
         @keyframes blink {
-
-            0%,
-            100% {
-                opacity: 0.2;
-            }
-
-            50% {
-                opacity: 1;
-            }
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
         }
 
         .typing-dot {
@@ -154,206 +148,76 @@
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #6b7280;
+            background: #9ca3af;
             animation: blink 1.2s infinite;
         }
 
-        .typing-dot:nth-child(2) {
-            animation-delay: 0.2s;
-        }
-
-        .typing-dot:nth-child(3) {
-            animation-delay: 0.4s;
-        }
+        .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.4s; }
 
         #chat-viewport {
             scroll-behavior: smooth;
-            height: 420px;
-            /* Increased to accommodate content comfortably */
+            height: 430px;
             display: flex;
             flex-direction: column;
         }
 
         @media (max-width: 640px) {
             #chat-viewport {
-                height: 400px;
+                height: 390px;
             }
         }
 
         #ai-typing {
             transition: opacity 0.2s ease;
-            min-height: 44px;
-            /* Reserved space */
+            min-height: 40px;
             display: flex;
             align-items: center;
         }
 
         /* Certificate hover */
         .cert-card {
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
         }
 
         .cert-card:hover {
-            transform: translateY(-4px);
+            transform: translateY(-6px);
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
         }
 
-        /* ─── NEW PROGRAM STYLES ─── */
-        .module-item {
-            border-bottom: 2px solid rgba(0, 0, 0, 0.05);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .module-header {
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 2.5rem 0;
-            background: transparent;
+        /* ─── PROGRAM STYLES ─── */
+        .block-tab-btn {
             transition: all 0.3s ease;
         }
-
-        .module-header:hover .module-title {
-            color: black !important;
-            -webkit-text-stroke: 0 !important;
-            transform: translateX(12px);
+        .block-tab-btn.active {
+            background: #1a1a1a;
+            color: white;
+            border-color: #1a1a1a;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
         }
-
-        .module-header:hover .module-number {
-            color: #FFEF00;
-            -webkit-text-stroke: 1.5px black;
-            opacity: 1;
-        }
-
-        .module-number {
-            font-size: 4rem;
-            font-weight: 900;
-            line-height: 1;
-            color: transparent;
-            -webkit-text-stroke: 1.5px rgba(0, 0, 0, 0.1);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            margin-right: 2rem;
-            font-family: 'Inter', sans-serif;
-            opacity: 0.6;
-        }
-
-        .module-item.active {
-            background: rgba(255, 239, 0, 0.02);
-            padding-left: 1rem;
-            padding-right: 1rem;
-            border-radius: 2rem;
-            border-bottom-color: transparent;
-            margin-bottom: 1rem;
-        }
-
-        .module-item.active .module-number {
-            color: #FFEF00;
-            -webkit-text-stroke: 1.5px black;
-            transform: scale(1.1);
-            opacity: 1;
-        }
-
-        .module-item.active .module-title {
-            color: black;
-            -webkit-text-stroke: 0;
-            font-weight: 800;
-        }
-
-        .module-item.active .module-header {
-            padding-bottom: 1rem;
-        }
-
-        .module-content {
-            display: grid;
-            grid-template-rows: 0fr;
-            transition: grid-template-rows 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-            overflow: hidden;
-        }
-
-        .module-item.active .module-content {
-            grid-template-rows: 1fr;
-            padding-bottom: 3rem;
-        }
-
-        .module-inner {
-            min-height: 0;
-        }
-
-        .topic-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 2rem;
-        }
-
-        .topic-card {
-            background: white;
-            border: 1px solid rgba(0, 0, 0, 0.08);
-            border-radius: 2rem;
-            padding: 2rem;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-        }
-
-        .topic-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-            border-color: #FFEF00;
-        }
-
-        .topic-card::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            width: 0;
-            height: 4px;
+        .block-tab-btn.active .block-badge {
             background: #FFEF00;
-            transition: all 0.4s ease;
-            transform: translateX(-50%);
-            border-radius: 2px;
+            color: #1a1a1a;
         }
 
-        .topic-card:hover::after {
-            width: 40%;
-        }
-
-        .module-toggle {
-            width: 56px;
-            height: 56px;
+        .topic-accordion-item {
+            border: 1.5px solid rgba(0, 0, 0, 0.08);
             border-radius: 1.5rem;
-            border: 2px solid rgba(0, 0, 0, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: all 0.3s ease;
             background: white;
         }
-
-        .module-item.active .module-toggle {
-            background: black;
-            border-color: black;
-            color: #FFEF00;
-            transform: rotate(45deg);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        .topic-accordion-item:hover {
+            border-color: #1a1a1a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.04);
         }
-
-        @media (max-width: 768px) {
-            .module-number {
-                font-size: 2.5rem;
-                margin-right: 1rem;
-            }
-
-            .module-header {
-                padding: 1.5rem 0;
-            }
-
-            .topic-grid {
-                grid-template-columns: 1fr;
-            }
+        .topic-accordion-item.active {
+            border-color: #1a1a1a;
+            background: #ffffff;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+        }
+        .topic-body {
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
     </style>
 
@@ -361,8 +225,8 @@
     {
       "@context": "https://schema.org",
       "@type": "Course",
-      "name": "Школа психологічного консультування — Авторський курс",
-      "description": "6-місячний авторський курс психологічного консультування. Від теорії до впевненої приватної практики з ШІ-тренажером, живими заняттями у Zoom та сертифікатом.",
+      "name": "Психологічне консультування: від теорії до впевненої практики — Авторський курс",
+      "description": "6-місячний авторський курс психологічного консультування Валерія Андросова. Системний інтегративний підхід (КПТ, Схема-терапія, DBT, ACT), 31 модуль, живі Zoom-сесії, ШІ-тренажер 24/7 та сертифікат.",
       "url": "https://psychoschool.vercel.app/",
       "image": "https://psychoschool.vercel.app/hero.png",
       "provider": {
@@ -373,23 +237,23 @@
       "instructor": {
         "@type": "Person",
         "name": "Валерій Андросов",
-        "jobTitle": "Психолог-консультант",
-        "description": "Сертифікований психолог-консультант. Спеціалізація: КПТ, інтегративний підхід."
+        "jobTitle": "Психолог-консультант, супервізор",
+        "description": "Сертифікований психолог-консультант із 10-річним досвідом. Член Української Спілки Психотерапевтів, керівник МЦ Mental Clinic."
       },
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "courseMode": "online",
-        "startDate": "2026-05-06T18:00:00",
+        "startDate": "2026-09-14T18:00:00",
         "location": {
           "@type": "VirtualLocation",
-          "name": "Zoom + Breakout rooms"
+          "name": "Zoom + Breakout rooms + 24/7 AI Simulator"
         },
         "offers": [
           {
             "@type": "Offer",
             "price": "25000",
             "priceCurrency": "UAH",
-            "name": "Повна оплата",
+            "name": "Повна оплата (зі знижкою)",
             "availability": "https://schema.org/InStock"
           },
           {
@@ -406,32 +270,35 @@
     </script>
 </head>
 
-<body class="overflow-x-hidden">
+<body class="overflow-x-hidden antialiased">
 
     <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
     <header class="fixed w-full z-50 py-4 px-6 md:px-12 glass-card">
         <div class="max-w-7xl mx-auto flex justify-between items-center">
             <!-- Logo -->
-            <div class="flex items-center gap-3">
+            <a href="#" class="flex items-center gap-3">
                 <img src="logo.svg" alt="Школа психологічного консультування" class="h-10 w-auto">
-            </div>
+            </a>
 
             <!-- Desktop nav -->
-            <nav class="hidden md:flex gap-8 font-semibold text-sm uppercase tracking-wider">
-                <a href="#author" class="hover:text-yellow-500 transition-colors">Про автора</a>
-                <a href="#about" class="hover:text-yellow-500 transition-colors">Про курс</a>
-                <a href="#ai" class="hover:text-yellow-500 transition-colors">ШІ-Агент</a>
-                <a href="#program" class="hover:text-yellow-500 transition-colors">Програма</a>
-                <a href="#price" class="hover:text-yellow-500 transition-colors">Вартість</a>
+            <nav class="hidden lg:flex gap-7 font-bold text-xs uppercase tracking-wider text-gray-700">
+                <a href="#about" class="hover:text-black transition-colors">Про курс</a>
+                <a href="#transformation" class="hover:text-black transition-colors">Чому цей курс</a>
+                <a href="#program" class="hover:text-black transition-colors">Програма (31 модуль)</a>
+                <a href="#toolkit" class="hover:text-black transition-colors">Арсенал практика</a>
+                <a href="#ai" class="hover:text-black transition-colors">ШІ-Тренажер</a>
+                <a href="#author" class="hover:text-black transition-colors">Автор</a>
+                <a href="#price" class="hover:text-black transition-colors">Вартість</a>
+                <a href="#faq" class="hover:text-black transition-colors">FAQ</a>
             </nav>
 
             <div class="flex items-center gap-3">
                 <a href="#register"
-                    class="bg-black text-white px-6 py-2 rounded-full text-sm font-bold btn-hover hidden sm:inline-block">Зареєструватися</a>
+                    class="bg-black text-white px-6 py-2.5 rounded-full text-xs font-black uppercase tracking-wider btn-hover hidden sm:inline-block">Зареєструватися</a>
 
                 <!-- Hamburger (mobile only) -->
                 <button id="menu-btn" aria-label="Відкрити меню" aria-expanded="false"
-                    class="md:hidden flex flex-col justify-center items-center gap-[5px] w-10 h-10 p-1.5 rounded-xl hover:bg-gray-100 transition-colors">
+                    class="lg:hidden flex flex-col justify-center items-center gap-[5px] w-10 h-10 p-1.5 rounded-xl hover:bg-gray-100 transition-colors">
                     <span class="menu-bar block h-0.5 w-6 bg-black"></span>
                     <span class="menu-bar block h-0.5 w-6 bg-black"></span>
                     <span class="menu-bar block h-0.5 w-6 bg-black"></span>
@@ -441,115 +308,278 @@
     </header>
 
     <!-- Mobile nav dropdown -->
-    <nav id="mobile-menu" class="md:hidden fixed top-[72px] left-0 right-0 z-40 bg-white
-                border-b border-gray-200 shadow-xl max-h-0 overflow-hidden">
-        <div class="flex flex-col py-2 px-6">
-            <a href="#author"
-                class="mobile-link py-4 font-semibold text-sm uppercase tracking-wider border-b border-gray-100">Про
-                автора</a>
+    <nav id="mobile-menu" class="lg:hidden fixed top-[72px] left-0 right-0 z-40 bg-white
+                border-b border-gray-200 shadow-2xl max-h-0 overflow-hidden">
+        <div class="flex flex-col py-3 px-6">
             <a href="#about"
-                class="mobile-link py-4 font-semibold text-sm uppercase tracking-wider border-b border-gray-100">Про
-                курс</a>
-            <a href="#ai"
-                class="mobile-link py-4 font-semibold text-sm uppercase tracking-wider border-b border-gray-100">ШІ-Агент</a>
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Про курс</a>
+            <a href="#transformation"
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Чому цей курс</a>
             <a href="#program"
-                class="mobile-link py-4 font-semibold text-sm uppercase tracking-wider border-b border-gray-100">Програма</a>
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Програма (31 модуль)</a>
+            <a href="#toolkit"
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Арсенал практика</a>
+            <a href="#ai"
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">ШІ-Тренажер</a>
+            <a href="#author"
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Автор</a>
             <a href="#price"
-                class="mobile-link py-4 font-semibold text-sm uppercase tracking-wider border-b border-gray-100">Вартість</a>
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Вартість</a>
+            <a href="#faq"
+                class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">FAQ</a>
             <a href="#register"
-                class="mobile-link my-4 bg-black text-white text-center py-3.5 rounded-2xl font-bold text-sm">Зареєструватися</a>
+                class="mobile-link my-4 bg-black text-white text-center py-3.5 rounded-2xl font-black text-sm uppercase tracking-wider">Зареєструватися</a>
         </div>
     </nav>
 
     <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-    <section class="min-h-screen hero-gradient flex flex-col justify-center pt-24 pb-12 px-6 md:px-12">
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-            <div class="order-2 md:order-1">
-                <!-- Cohort badges -->
+    <section class="min-h-screen hero-gradient flex flex-col justify-center pt-28 pb-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-7">
+                <!-- Badges -->
                 <div class="flex flex-wrap gap-2 mb-6">
                     <div
-                        class="inline-flex items-center gap-1.5 bg-yellow-brand text-black px-4 py-1.5 rounded-full text-xs font-black tracking-wider uppercase">
-                        🏆 10-й набір • З 2019 року
+                        class="inline-flex items-center gap-1.5 bg-yellow-brand text-black px-4 py-1.5 rounded-full text-xs font-black tracking-wider uppercase shadow-sm">
+                        🏆 10-й потік • Досвід з 2019 року
                     </div>
                     <div
                         class="inline-flex items-center gap-1.5 bg-black text-white px-4 py-1.5 rounded-full text-xs font-black tracking-wider uppercase">
-                        ✨ Суттєво оновлений з ШІ
+                        🎓 144 академічні години
+                    </div>
+                    <div
+                        class="inline-flex items-center gap-1.5 bg-gray-100 text-gray-800 border border-gray-300 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase">
+                        🤖 ШІ-тренажер 24/7
                     </div>
                 </div>
-                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-8">
-                    Від теорії до <span class="bg-yellow-brand px-2">впевненої</span> приватної практики
+
+                <!-- Main Heading -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-black leading-[1.1] mb-6 tracking-tight">
+                    Психологічне консультування: <br class="hidden sm:inline">
+                    <span class="bg-yellow-brand px-2 py-0.5 rounded-lg inline-block mt-1">від теорії до впевненої</span> практики
                 </h1>
-                <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-lg">
-                    Опануйте головні методи та інструменти психологічного консультування з використанням інноваційного
-                    ШІ-тренажера для відпрацювання реальних кейсів.
+
+                <!-- Subtitle -->
+                <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-2xl leading-relaxed font-normal">
+                    Авторський 6-місячний курс Валерія Андросова. <strong>31 насичений модуль</strong>, системний інтегративний інструментарій, живе відпрацювання у Zoom-трійках та персональний ШІ-супервізор цілодобово.
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4 mb-10">
+
+                <!-- Methods Ribbon -->
+                <div class="mb-8 p-4 rounded-2xl bg-white/80 border border-gray-200 backdrop-blur-sm">
+                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-2">Інтегративна доказова база курсу:</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-yellow-brand/30 border border-yellow-brand text-black text-xs font-bold px-3 py-1 rounded-lg">КПТ (CBT)</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Схема-терапія (Янг)</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">DBT-навички (Лайнен)</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">ACT (Терапія прийняття)</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Мотиваційне інтерв'ю</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">DSM-5 & МКХ-11</span>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-8">
                     <a href="#register"
-                        class="bg-yellow-brand text-black px-10 py-4 rounded-2xl font-bold text-lg text-center btn-hover">Почати
+                        class="bg-yellow-brand text-black px-10 py-4 rounded-2xl font-black text-lg text-center btn-hover shadow-lg">Почати
                         навчання</a>
                     <a href="#program"
-                        class="border-2 border-black text-black px-10 py-4 rounded-2xl font-bold text-lg text-center hover:bg-black hover:text-white transition-all">Дивитися
-                        програму</a>
+                        class="border-2 border-black bg-white text-black px-8 py-4 rounded-2xl font-bold text-lg text-center hover:bg-black hover:text-white transition-all">Дивитися
+                        програму (31 модуль)</a>
                 </div>
 
-                <!-- Free lessons nudge -->
-                <div
-                    class="inline-flex items-center gap-2 bg-yellow-brand/20 border border-yellow-brand rounded-xl px-4 py-2 mb-4 text-sm font-semibold">
-                    🎁 Залиште заявку — одразу отримаєте <strong>4 безкоштовних уроки</strong> в боті
+                <!-- Free lessons gift badge -->
+                <div class="inline-flex items-center gap-3 bg-yellow-brand/20 border border-yellow-brand rounded-2xl px-5 py-3 text-sm font-semibold mb-6">
+                    <span class="text-xl">🎁</span>
+                    <span>Залиште заявку — одразу отримаєте <strong>4 безкоштовні уроки</strong> в Telegram-боті</span>
                 </div>
 
-                <!-- Countdown timer -->
-                <div class="bg-black/90 backdrop-blur-sm text-white rounded-3xl px-8 py-5 inline-flex items-center gap-8 flex-wrap border border-white/10 shadow-2xl">
-                    <div class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 border-r border-white/10 pr-8">Старт 6 травня<br>о 18:00:</div>
+                <!-- Countdown & Places bar -->
+                <div class="bg-black text-white rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6 border border-white/10 shadow-2xl">
+                    <div class="border-b sm:border-b-0 sm:border-r border-white/15 pb-4 sm:pb-0 sm:pr-6">
+                        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-yellow-brand mb-1">Старт курсу:</div>
+                        <div class="text-lg font-black">14 вересня о 18:00</div>
+                        <div class="text-xs text-gray-400 mt-1">🔴 Залишилось 6 з 20 місць</div>
+                    </div>
                     <div class="flex items-center gap-3" id="countdown">
                         <div class="text-center">
                             <div class="text-2xl font-black text-yellow-brand" id="countdown-days">--</div>
-                            <div class="text-xs text-gray-400 font-semibold">днів</div>
+                            <div class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">днів</div>
                         </div>
                         <div class="text-yellow-brand font-black text-xl">:</div>
                         <div class="text-center">
                             <div class="text-2xl font-black text-yellow-brand" id="countdown-hours">--</div>
-                            <div class="text-xs text-gray-400 font-semibold">годин</div>
+                            <div class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">годин</div>
                         </div>
                         <div class="text-yellow-brand font-black text-xl">:</div>
                         <div class="text-center">
                             <div class="text-2xl font-black text-yellow-brand" id="countdown-mins">--</div>
-                            <div class="text-xs text-gray-400 font-semibold">хвилин</div>
+                            <div class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">хв</div>
                         </div>
                         <div class="text-yellow-brand font-black text-xl">:</div>
                         <div class="text-center">
                             <div class="text-2xl font-black text-yellow-brand" id="countdown-secs">--</div>
-                            <div class="text-xs text-gray-400 font-semibold">секунд</div>
+                            <div class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">сек</div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="order-1 md:order-2 relative hidden md:block">
-                <div class="w-full aspect-square rounded-[3rem] overflow-hidden relative ai-glow">
+            <!-- Hero Right Card -->
+            <div class="lg:col-span-5 relative hidden md:block">
+                <div class="w-full aspect-[4/4.5] rounded-[3rem] overflow-hidden relative ai-glow border-4 border-black/10 bg-white">
                     <img src="hero.png" alt="Школа психологічного консультування"
                         class="w-full h-full object-cover object-center">
                 </div>
-                <!-- Floating badge -->
-                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl max-w-[200px]">
-                    <div class="text-3xl font-bold mb-1">144</div>
-                    <div class="text-sm text-gray-500 font-medium">години глибокого занурення у практику</div>
+                <!-- Floating metrics badge -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl max-w-[240px] border border-gray-100">
+                    <div class="text-3xl font-black mb-1 flex items-center gap-2">
+                        <span>31</span>
+                        <span class="text-xs bg-yellow-brand px-2 py-0.5 rounded-full font-bold">модуль</span>
+                    </div>
+                    <div class="text-xs text-gray-600 font-semibold leading-snug">Повний маршрут: від встановлення контакту до клінічних кейсів</div>
+                </div>
+                <div class="absolute -top-6 -right-6 bg-black text-white p-5 rounded-3xl shadow-2xl max-w-[210px] border border-white/10">
+                    <div class="text-2xl font-black text-yellow-brand mb-0.5">100%</div>
+                    <div class="text-xs text-gray-300 font-medium">Гарантія повернення коштів на перших 5 заняттях</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ KEY STATS BAR ═══════════════════════════════ -->
+    <section id="about" class="py-16 px-6 md:px-12 bg-black text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center divide-y lg:divide-y-0 lg:divide-x divide-white/15">
+                <div class="p-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">31</div>
+                    <p class="text-gray-300 text-sm font-medium">Тематичний модуль: 4 системні блоки знань</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">144</div>
+                    <p class="text-gray-300 text-sm font-medium">Академічні години глибокої практики та супервізій</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">24/7</div>
+                    <p class="text-gray-300 text-sm font-medium">ШІ-тренажер у 3 ролях для щоденної безпечної практики</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">2 міс</div>
+                    <p class="text-gray-300 text-sm font-medium">І більшість студентів вже починають брати перших клієнтів</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ═══════════════════════════════ TRANSFORMATION: PAIN TO POWER ═══════════════════════════════ -->
+    <section id="transformation" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div
+                    class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Чому традиційне навчання не працює
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Від страху та невпевненості — до системної приватної практики</h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">Курс усуває 4 головні бар'єри, які заважають психологам розпочати консультувати.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">Біль: «Знаю купу теорії, але боюся сісти навпроти клієнта»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Університети дають академічні знання, але не пояснюють, що саме казати в перші 5 хвилин, як укладати контракт та як тримати рамку сесії.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Чіткий 5-етапний алгоритм сесії, протокол першого інтерв'ю, концептуалізація випадку 5P та відпрацювання вправ контакту.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">Біль: «Хаос у методах — не розумію, яку техніку обрати»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Початківець хаотично хапається за все поспіль, клієнт не бачить динаміки і кидає терапію після 2–3 зустрічей.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Системний мультимодальний підхід: модель ABCDE, сократівські запитання, протоколи думок DTP, поведінкова активація та ACT-цінності.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">Біль: «Панічний страх складних діагнозів (МРО, ПТСР, тривога)»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Страх не розпізнати розлад особистості, зайти у глухий кут або нашкодити клієнту при гострому дистресі чи суїцидальній загрозі.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Розбір Кластерів A/B/C розладів особистості за DSM-5, Схема-терапія, навички DBT, ERP-протокол при ОКР, протокол Фоа при ПТСР та оцінка ризиків.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">Біль: «Немає де безпечно тренуватися без ризику»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Тренуватися на знайомих — небезпечно й неетично. Шукати платних клієнтів без впевненості — страшно.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            28+ годин відпрацювань у Zoom breakout rooms під кураторством тренера + необмежений доступ до персонального ШІ-тренажера 24/7.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
     <!-- ═══════════════════════════════ VIDEO INTRO ═══════════════════════════════ -->
-    <section class="py-20 px-6 md:px-12 bg-white">
+    <section class="py-20 px-6 md:px-12 bg-gray-50">
         <div class="max-w-4xl mx-auto">
             <div class="text-center mb-10">
                 <div
                     class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-bold mb-4 tracking-widest uppercase">
-                    Відеозапрошення</div>
-                <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">Дізнайтеся більше про курс<br>за 3 хвилини
+                    Відеозапрошення від автора</div>
+                <h2 class="text-3xl md:text-4xl font-black leading-tight">Дізнайтеся більше про програму<br>за 3 хвилини
                 </h2>
             </div>
-            <div class="relative w-full rounded-[2rem] overflow-hidden shadow-2xl" style="padding-top: 56.25%;">
+            <div class="relative w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-black" style="padding-top: 56.25%;">
                 <iframe src="https://www.youtube-nocookie.com/embed/ma8xzgUTcSM?rel=0&modestbranding=1"
                     title="Відеозапрошення на курс"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -559,240 +589,207 @@
         </div>
     </section>
 
-    <!-- ═══════════════════════════════ STATS / ABOUT ═══════════════════════════════ -->
-    <section id="about" class="py-24 px-6 md:px-12 bg-black text-white">
+    <!-- ═══════════════════════════════ PROGRAM SECTION (4 BLOCKS, 31 TOPICS) ═══════════════════════════════ -->
+    <section id="program" class="py-24 px-6 md:px-12 bg-white">
         <div class="max-w-7xl mx-auto">
-            <div class="grid md:grid-cols-3 gap-12 text-center">
-                <div class="p-8 border-r border-white/10 last:border-0">
-                    <div class="text-yellow-brand text-5xl font-bold mb-4">24/7</div>
-                    <p class="text-gray-400">Підтримка та практика в ШІ-тренажері</p>
-                </div>
-                <div class="p-8 border-r border-white/10 last:border-0">
-                    <div class="text-yellow-brand text-5xl font-bold mb-4">2</div>
-                    <p class="text-gray-400">Заняття на тиждень по 2 години</p>
-                </div>
-                <div class="p-8">
-                    <div class="text-yellow-brand text-5xl font-bold mb-4">31</div>
-                    <p class="text-gray-400">Ключова тема — від перших хвилин до РХП та ПТСР</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════════════ FOR WHOM ═══════════════════════════════ -->
-    <section class="py-24 px-6 md:px-12 bg-white">
-        <div class="max-w-7xl mx-auto">
+            
             <div class="text-center mb-16">
                 <div
                     class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
-                    Для кого цей курс
+                    Навчальний план
                 </div>
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Ви на правильному місці, якщо...</h2>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Повна програма курсу: 4 системні блоки</h2>
+                <p class="text-gray-500 max-w-3xl mx-auto text-lg leading-relaxed">
+                    31 практичне заняття. Кожна тема містить конкретні робочі інструменти, алгоритми та вправи, які можна застосовувати одразу в роботі.
+                </p>
             </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div
-                    class="border-2 border-black rounded-3xl p-8 hover:bg-yellow-brand transition-colors duration-200 group">
-                    <div class="text-4xl mb-4">🎓</div>
-                    <h3 class="text-lg font-black mb-3">Ви студент або випускник</h3>
-                    <p class="text-gray-500 text-sm group-hover:text-black transition-colors">Маєте теоретичну базу, але
-                        ще не відчуваєте впевненості в реальній консультаційній роботі з клієнтами.</p>
-                </div>
-                <div
-                    class="border-2 border-black rounded-3xl p-8 hover:bg-yellow-brand transition-colors duration-200 group">
-                    <div class="text-4xl mb-4">🧠</div>
-                    <h3 class="text-lg font-black mb-3">Практикуєте, але без системи</h3>
-                    <p class="text-gray-500 text-sm group-hover:text-black transition-colors">Ведете клієнтів, але
-                        відчуваєте прогалини в структурі сесій або складних випадках (тривога, ПТСР, сімейні кризи).</p>
-                </div>
-                <div
-                    class="border-2 border-black rounded-3xl p-8 hover:bg-yellow-brand transition-colors duration-200 group">
-                    <div class="text-4xl mb-4">🏠</div>
-                    <h3 class="text-lg font-black mb-3">Хочете відкрити практику</h3>
-                    <p class="text-gray-500 text-sm group-hover:text-black transition-colors">Мрієте про власну приватну
-                        практику і потребуєте чіткого шляху від перших навичок до стабільного потоку клієнтів.</p>
-                </div>
-                <div
-                    class="border-2 border-black rounded-3xl p-8 hover:bg-yellow-brand transition-colors duration-200 group">
-                    <div class="text-4xl mb-4">💼</div>
-                    <h3 class="text-lg font-black mb-3">Суміжна спеціальність</h3>
-                    <p class="text-gray-500 text-sm group-hover:text-black transition-colors">Ви соціальний працівник,
-                        педагог, HR або коуч — і хочете розширити компетентності інструментами психологічного
-                        консультування.</p>
-                </div>
+
+            <!-- Block Selector Tabs -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12" id="block-tabs-container">
+                <!-- Injected via JS -->
             </div>
-        </div>
-    </section>
 
-    <!-- ═══════════════════════════════ LEGAL BASIS ═══════════════════════════════ -->
-    <section class="py-20 px-6 md:px-12 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto">
+            <!-- Block Active Header Info -->
+            <div id="active-block-info" class="mb-8 p-6 sm:p-8 bg-gray-50 rounded-3xl border border-gray-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <!-- Injected via JS -->
+            </div>
 
-            <!-- Header -->
-            <div class="flex items-center gap-4 mb-12">
-                <div class="text-4xl shrink-0">⚖️</div>
+            <!-- Topics Accordion List -->
+            <div class="space-y-4" id="topics-accordion">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Bot CTA for Program -->
+            <div class="mt-16 p-8 sm:p-10 rounded-[2.5rem] bg-black text-white flex flex-col md:flex-row items-center justify-between gap-8">
                 <div>
-                    <h2 class="text-2xl md:text-3xl font-black">Правова основа та вимоги до участі</h2>
-                    <p class="text-gray-400 mt-1">Ми дбаємо про стандарти галузі — тому чесно говоримо про межі
-                        компетентностей</p>
+                    <span class="bg-yellow-brand text-black text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">PDF-програма</span>
+                    <h3 class="text-2xl font-black mt-3 mb-2">Хочете отримати повний план тем у Telegram?</h3>
+                    <p class="text-gray-400 text-sm max-w-xl">Натисніть кнопку — наш бот миттєво надішле список усіх 31 модулів разом із 4 безкоштовними уроками.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0">
+                    <a href="https://t.me/psy_school_ua_bot?start=program" target="_blank"
+                        class="inline-flex items-center justify-center gap-3 bg-yellow-brand text-black px-8 py-4 rounded-2xl font-black text-base btn-hover">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.1 13.945l-2.94-.92c-.64-.203-.654-.64.136-.954l11.49-4.43c.532-.194 1 .13.807.58z" />
+                        </svg>
+                        Отримати в боті
+                    </a>
+                    <button type="button" onclick="openQuestionModal()"
+                        class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white px-6 py-4 rounded-2xl font-bold text-base transition-colors border border-white/20">
+                        💬 Задати питання тренеру
+                    </button>
                 </div>
             </div>
 
-            <!-- Two columns -->
-            <div class="grid md:grid-cols-2 gap-8">
-
-                <!-- Left: who -->
-                <div class="bg-gray-800 rounded-3xl p-8">
-                    <h3 class="text-lg font-black uppercase tracking-wider text-yellow-brand mb-6">Курс призначений для
-                    </h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3">
-                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
-                            <div>
-                                <span class="font-bold">Лікарів-психіатрів</span>
-                                <p class="text-gray-400 text-sm mt-0.5">Спеціальність «Психіатрія» (МОЗ України)</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
-                            <div>
-                                <span class="font-bold">Психотерапевтів</span>
-                                <p class="text-gray-400 text-sm mt-0.5">Згідно з Наказом МОЗ №958 від 26.05.2023</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
-                            <div>
-                                <span class="font-bold">Психологів</span>
-                                <p class="text-gray-400 text-sm mt-0.5">Спеціальність 053 «Психологія», ступінь не нижче
-                                    бакалавра</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
-                            <div>
-                                <span class="font-bold">Студентів вищезазначених спеціальностей</span>
-                                <p class="text-gray-400 text-sm mt-0.5">Починайте набувати практичних навичок ще під час
-                                    навчання</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Right: disclaimer -->
-                <div class="bg-gray-800 rounded-3xl p-8 flex flex-col">
-                    <h3 class="text-lg font-black uppercase tracking-wider text-gray-400 mb-6">Важливо знати</h3>
-                    <div class="space-y-4 flex-1">
-                        <div class="flex items-start gap-3">
-                            <span class="text-2xl shrink-0">📋</span>
-                            <p class="text-gray-300 leading-relaxed">
-                                <strong class="text-white">Цей курс не надає права на консультативну діяльність</strong>
-                                в Україні. Жоден приватний курс чи сертифікат — незалежно від тривалості — не замінює
-                                диплом державного зразка.
-                            </p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="text-2xl shrink-0">🏛️</span>
-                            <p class="text-gray-300 leading-relaxed">
-                                Відповідно до <strong class="text-white">Закону України №4223-IX</strong> «Про систему
-                                охорони психічного здоров'я» (2025), право на психологічне консультування мають лише
-                                фахівці з відповідним дипломом державного зразка.
-                            </p>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="text-2xl shrink-0">💡</span>
-                            <p class="text-gray-300 leading-relaxed">
-                                Курс є <strong class="text-white">поглибленням практичних навичок</strong> для тих, хто
-                                вже має або здобуває відповідну освіту — і хоче впевнено почати або розвинути приватну
-                                практику.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- CTA -->
-                    <div class="mt-6 pt-6 border-t border-gray-700">
-                        <p class="text-gray-400 text-sm mb-3">Не впевнені, чи підходить курс у вашому випадку?</p>
-                        <button type="button" onclick="openQuestionModal()"
-                            class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-colors">
-                            💬 Задати питання тренеру
-                        </button>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- ═══════════════════════════════ FORMAT ═══════════════════════════════ -->
-    <section class="py-24 px-6 md:px-12 bg-gray-50">
+    <!-- ═══════════════════════════════ TOOLKIT / PRACTICAL ARSENAL ═══════════════════════════════ -->
+    <section id="toolkit" class="py-24 px-6 md:px-12 bg-gray-50">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-16">
                 <div
                     class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
-                    Формат навчання
+                    Практичний результат
                 </div>
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Як проходить курс</h2>
-                <p class="text-gray-500 text-lg max-w-2xl mx-auto">6 місяців структурованого навчання — без відриву від
-                    роботи</p>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Що ви забираєте з собою після курсу</h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">Не просто теоретичні конспекти, а повний робочий арсенал практикуючого психолога-консультанта.</p>
             </div>
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <div class="bg-white rounded-3xl p-8 border-2 border-transparent hover:border-black transition-colors">
-                    <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">🎥
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-white p-8 rounded-[2rem] border-2 border-black/5 hover:border-black transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">📁</div>
+                        <h3 class="text-xl font-black mb-3">12+ клінічних протоколів та бланків</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">
+                            Готові бланки для сесій: протокол DTP (6 колонок), концептуалізація 5P, шкали дистресу SUDs, безпековий план суїцидального ризику та щоденники думок.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-black mb-3">Zoom-заняття</h3>
-                    <p class="text-gray-500">2 рази на тиждень по 2 години в прямому ефірі. Живе спілкування з тренером
-                        та групою.</p>
+                    <span class="mt-6 text-xs font-bold text-black uppercase tracking-wider">Готово до друку та роботи →</span>
                 </div>
-                <div class="bg-white rounded-3xl p-8 border-2 border-transparent hover:border-black transition-colors">
-                    <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">👥
+
+                <div class="bg-white p-8 rounded-[2rem] border-2 border-black/5 hover:border-black transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">🤖</div>
+                        <h3 class="text-xl font-black mb-3">ШІ-симулятор сесій 24/7</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">
+                            Персональний тренажер для моделювання розмов із тривожними, депресивними та складними клієнтами перед реальною консультацією.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-black mb-3">Breakout кімнати</h3>
-                    <p class="text-gray-500">Робота в міні-групах: відпрацювання кейсів у парах і трійках під наглядом
-                        тренера. Практика з живими людьми.</p>
+                    <span class="mt-6 text-xs font-bold text-black uppercase tracking-wider">Безлімітна практика →</span>
                 </div>
-                <div class="bg-white rounded-3xl p-8 border-2 border-transparent hover:border-black transition-colors">
-                    <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">📹
+
+                <div class="bg-white p-8 rounded-[2rem] border-2 border-black/5 hover:border-black transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">🎓</div>
+                        <h3 class="text-xl font-black mb-3">Офіційні сертифікати</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">
+                            Підтвердження успішного завершення та сертифікації із зазначенням 144 академічних годин та пройдених тем для підтвердження кваліфікації.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-black mb-3">Записи занять</h3>
-                    <p class="text-gray-500">Кожне заняття записується. Переглядайте у зручний час, повертайтеся до
-                        складних тем скільки потрібно.</p>
+                    <span class="mt-6 text-xs font-bold text-black uppercase tracking-wider">Державний стандарт годин →</span>
                 </div>
-                <div class="bg-white rounded-3xl p-8 border-2 border-transparent hover:border-black transition-colors">
-                    <div class="w-14 h-14 bg-black rounded-2xl flex items-center justify-center text-2xl mb-6">🤖</div>
-                    <h3 class="text-xl font-black mb-3">ШІ-тренажер 24/7</h3>
-                    <p class="text-gray-500">Між заняттями відпрацьовуйте навички з ШІ-агентом у ролі клієнта, психолога
-                        або супервізора — будь-коли.</p>
-                </div>
-                <div class="bg-white rounded-3xl p-8 border-2 border-transparent hover:border-black transition-colors">
-                    <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">📋
+
+                <div class="bg-white p-8 rounded-[2rem] border-2 border-black/5 hover:border-black transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">🤝</div>
+                        <h3 class="text-xl font-black mb-3">Спільнота та супервізія</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">
+                            Закритий професійний чат випускників, інтервізійні зустрічі, можливість перенаправлення клієнтів та підтримка колег після завершення.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-black mb-3">Сертифікаційні кейми</h3>
-                    <p class="text-gray-500">Наприкінці курсу — практичні екзаменаційні кейси для підтвердження
-                        компетентності та отримання сертифікату.</p>
+                    <span class="mt-6 text-xs font-bold text-black uppercase tracking-wider">Нетворкінг та безпека →</span>
                 </div>
-                <div class="bg-black text-white rounded-3xl p-8">
-                    <div class="w-14 h-14 bg-yellow-brand rounded-2xl flex items-center justify-center text-2xl mb-6">📅
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ AI AGENT DEMO ═══════════════════════════════ -->
+    <section id="ai" class="py-24 px-6 md:px-12 overflow-hidden bg-white">
+        <div class="max-w-5xl mx-auto">
+
+            <!-- Header -->
+            <div class="text-center mb-12">
+                <div
+                    class="bg-yellow-brand inline-block px-4 py-1 rounded-lg text-xs font-black uppercase tracking-tighter mb-4">
+                    Інновація ШПК</div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 leading-tight">Персональний ШІ-асистент та супервізор</h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+                    Відпрацьовуйте навички у безпечному просторі 24/7 без страху помилитися. Оберіть режим, щоб протестувати симуляцію прямо зараз:
+                </p>
+            </div>
+
+            <!-- Role tabs -->
+            <div class="flex flex-col sm:flex-row gap-3 mb-8 justify-center">
+                <button
+                    class="role-tab active flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-black text-left sm:text-center"
+                    data-role="supervisor">
+                    <span
+                        class="role-tab-icon bg-yellow-brand text-black w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">🎓</span>
+                    <div>
+                        <div class="font-black text-sm uppercase tracking-wide">Супервізор</div>
+                        <div class="text-xs text-gray-500 font-normal">Розбирає кейси та дає поради</div>
                     </div>
-                    <h3 class="text-xl font-black mb-3 text-white">Старт 6 травня</h3>
-                    <p class="text-gray-400">Набір закривається після заповнення 20 місць. Наразі реєстрація відкрита.
-                    </p>
-                    <a href="#register"
-                        class="mt-6 inline-block bg-yellow-brand text-black px-6 py-3 rounded-xl font-bold text-sm btn-hover">
-                        Забронювати місце →
-                    </a>
+                </button>
+                <button
+                    class="role-tab flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-gray-200 text-left sm:text-center"
+                    data-role="client">
+                    <span
+                        class="role-tab-icon bg-gray-100 w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">👤</span>
+                    <div>
+                        <div class="font-black text-sm uppercase tracking-wide">Клієнт</div>
+                        <div class="text-xs text-gray-500 font-normal">Симулює паніку / тривогу / ОКР</div>
+                    </div>
+                </button>
+                <button
+                    class="role-tab flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-gray-200 text-left sm:text-center"
+                    data-role="psychologist">
+                    <span
+                        class="role-tab-icon bg-gray-100 w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">🧠</span>
+                    <div>
+                        <div class="font-black text-sm uppercase tracking-wide">Психолог</div>
+                        <div class="text-xs text-gray-500 font-normal">Показує еталонні інтервенції</div>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Chat window -->
+            <div class="bg-black rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-black">
+                <!-- Status bar -->
+                <div class="flex items-center gap-3 px-6 py-4 border-b border-white/10 bg-black">
+                    <div class="w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse"></div>
+                    <span id="ai-status-label" class="text-white font-bold text-sm">Супервізор активний</span>
+                    <span id="ai-status-sub" class="text-gray-500 text-xs ml-auto">ШІ-тренажер курсу</span>
+                </div>
+                <!-- Viewport -->
+                <div id="chat-viewport" class="px-6 py-6 space-y-4 overflow-y-auto bg-gray-950">
+                    <div id="chat-messages" class="space-y-4"></div>
+                    <!-- Typing indicator -->
+                    <div id="ai-typing" class="opacity-0 pointer-events-none">
+                        <div class="bg-gray-800 rounded-2xl px-4 py-3 flex gap-1.5 items-center">
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                        </div>
+                    </div>
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- ═══════════════════════════════ AUTHOR ═══════════════════════════════ -->
     <section id="author" class="py-24 px-6 md:px-12 bg-white">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-            <!-- Photo with decorative accent -->
+            
+            <!-- Photo -->
             <div class="relative flex justify-center md:justify-start">
-                <div class="relative w-full max-w-sm md:max-w-none">
-                    <div class="rounded-[3rem] overflow-hidden aspect-[4/5] bg-gray-100">
-                        <img src="photo.jpg" alt="Автор курсу" class="w-full h-full object-cover object-top">
+                <div class="relative w-full max-w-md">
+                    <div class="rounded-[3rem] overflow-hidden aspect-[4/5] bg-gray-100 border-4 border-black">
+                        <img src="photo.jpg" alt="Валерій Андросов — Автор курсу" class="w-full h-full object-cover object-top">
                     </div>
-                    <!-- Yellow decorative block -->
                     <div class="absolute -bottom-4 -right-4 w-full h-full bg-yellow-brand rounded-[3rem] -z-10"></div>
                 </div>
             </div>
@@ -800,61 +797,63 @@
             <!-- Bio -->
             <div>
                 <div
-                    class="bg-black text-white inline-block px-4 py-1 rounded-full text-xs font-bold mb-6 tracking-widest uppercase">
-                    Про автора
+                    class="bg-black text-white inline-block px-4 py-1 rounded-full text-xs font-black mb-6 tracking-widest uppercase">
+                    Про автора та тренера
                 </div>
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
-                    <!-- ЗАМІНІТЬ НА СВОЄ ІМ'Я -->
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-6 leading-tight">
                     Валерій Андросов
                 </h2>
-                <p class="text-gray-600 text-lg leading-relaxed mb-8">
-                    <!-- ЗАМІНІТЬ НА СВІЙ ТЕКСТ БІО (2–3 речення) -->
-                    Психолог-консультант із 10-річним досвідом приватної практики. Спеціалізуюся на
-                    когнітивно-поведінковій психології та роботі з тривожними й депресивними розладами, та сімейними
-                    парами. Мета цього курсу — передати вам не просто знання, а живу практику, яка дійсно працює з
-                    реальними людьми.
+                <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                    Психолог-консультант із <strong>10-річним досвідом приватної практики</strong> та супервізії. Спеціалізуюся на інтегративному підході, когнітивно-поведінковій терапії, Схема-терапії та роботі з тривожними, депресивними розладами та сімейними парами.
                 </p>
-                <!-- Credential chips — відредагуйте під свої дані -->
-                <div class="flex flex-wrap gap-3">
-                    <span class="bg-yellow-brand px-4 py-2 rounded-full text-sm font-bold">Практикуючий психолог</span>
-                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-semibold">Інтегративний підхід</span>
-                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-semibold">Діючий член Української
-                        Спілки Психотерапевтів</span>
-                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-semibold">Керівник МЦ "Mental
-                        Clinic"</span>
+                <p class="text-gray-600 text-base leading-relaxed mb-8">
+                    «Моя мета — передати вам не абстрактну суху теорію, а живу систему навичок, з якою ви зможете впевнено зайти в кабінет (чи онлайн-сесію) до реального клієнта з чітким планом дій.»
+                </p>
+
+                <!-- Credential chips -->
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="bg-yellow-brand text-black px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider">Практикуючий психолог</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Інтегративний підхід (КПТ, Схема, ACT)</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Діючий член Української Спілки Психотерапевтів (УСП)</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Керівник МЦ "Mental Clinic"</span>
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- ═══════════════════════════════ CERTIFICATES ═══════════════════════════════ -->
-    <section id="certificates" class="py-16 px-6 md:px-12 bg-gray-50">
+    <section id="certificates" class="py-20 px-6 md:px-12 bg-gray-50">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-12">
-                <h3 class="text-2xl font-extrabold uppercase tracking-wider mb-2">Підтверджена кваліфікація</h3>
-                <p class="text-gray-500">Натисніть на сертифікат, щоб переглянути повністю</p>
+                <div
+                    class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-3 tracking-widest uppercase">
+                    Документи про навчання
+                </div>
+                <h3 class="text-3xl font-black uppercase tracking-tight mb-2">Підтверджена кваліфікація</h3>
+                <p class="text-gray-500">Натисніть на сертифікат, щоб відкрити його у повному розмірі</p>
             </div>
             <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
-                <div class="cert-card bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm cursor-pointer"
-                    onclick="openCert('Certificate-1.png', 'Сертифікат про успішне навчання і проходження сертифікації')">
+                <div class="cert-card bg-white rounded-3xl overflow-hidden border-2 border-black/10 shadow-sm cursor-pointer"
+                    onclick="openCert('Certificate-1.png', 'Сертифікат про успішне навчання і проходження сертифікації (144 академічні години)')">
                     <div class="overflow-hidden bg-gray-50">
                         <img src="Certificate-1.png" alt="Сертифікат про сертифікацію"
                             class="w-full object-cover hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-5 text-center">
-                        <p class="font-semibold text-sm text-gray-700">Сертифікат про успішне навчання</p>
-                        <p class="text-xs text-gray-400 mt-1">та проходження сертифікації</p>
+                        <p class="font-bold text-sm text-gray-800">Сертифікат з відзнакою про проходження сертифікації</p>
+                        <p class="text-xs text-gray-400 mt-1">Видається після захисту підсумкових кейсів</p>
                     </div>
                 </div>
-                <div class="cert-card bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm cursor-pointer"
-                    onclick="openCert('Certificate-2.png', 'Сертифікат про прослуховування')">
+                <div class="cert-card bg-white rounded-3xl overflow-hidden border-2 border-black/10 shadow-sm cursor-pointer"
+                    onclick="openCert('Certificate-2.png', 'Сертифікат про прослуховування авторського курсу')">
                     <div class="overflow-hidden bg-gray-50">
                         <img src="Certificate-2.png" alt="Сертифікат про прослуховування"
                             class="w-full object-cover hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-5 text-center">
-                        <p class="font-semibold text-sm text-gray-700">Сертифікат про прослуховування</p>
-                        <p class="text-xs text-gray-400 mt-1">підтвердження навчання</p>
+                        <p class="font-bold text-sm text-gray-800">Сертифікат про прослуховування курсу</p>
+                        <p class="text-xs text-gray-400 mt-1">Підтвердження проходження навчальних годин</p>
                     </div>
                 </div>
             </div>
@@ -872,107 +871,92 @@
         </div>
     </div>
 
-    <!-- ═══════════════════════════════ AI AGENT ═══════════════════════════════ -->
-    <section id="ai" class="py-24 px-6 md:px-12 overflow-hidden bg-white">
-        <div class="max-w-5xl mx-auto">
+    <!-- ═══════════════════════════════ LEGAL BASIS ═══════════════════════════════ -->
+    <section class="py-20 px-6 md:px-12 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto">
 
             <!-- Header -->
-            <div class="text-center mb-12">
-                <div
-                    class="bg-yellow-brand inline-block px-4 py-1 rounded-lg text-xs font-black uppercase tracking-tighter mb-4">
-                    Технологія 2026</div>
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Персональний ШІ-асистент</h2>
-                <p class="text-gray-500 text-lg max-w-2xl mx-auto">Відпрацьовуйте реальні сесії 24/7 — асистент працює у
-                    трьох режимах. Натисніть на роль, щоб побачити, як це виглядає.</p>
-            </div>
-
-            <!-- Role tabs -->
-            <div class="flex flex-col sm:flex-row gap-3 mb-8 justify-center">
-                <button
-                    class="role-tab active flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-black text-left sm:text-center"
-                    data-role="supervisor">
-                    <span
-                        class="role-tab-icon bg-yellow-brand text-black w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">🎓</span>
-                    <div>
-                        <div class="font-black text-sm uppercase tracking-wide">Супервізор</div>
-                        <div class="text-xs text-gray-500 font-normal">Розбирає теми та помилки</div>
-                    </div>
-                </button>
-                <button
-                    class="role-tab flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-gray-200 text-left sm:text-center"
-                    data-role="client">
-                    <span
-                        class="role-tab-icon bg-gray-100 w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">👤</span>
-                    <div>
-                        <div class="font-black text-sm uppercase tracking-wide">Клієнт</div>
-                        <div class="text-xs text-gray-500 font-normal">Симулює реальну сесію</div>
-                    </div>
-                </button>
-                <button
-                    class="role-tab flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-gray-200 text-left sm:text-center"
-                    data-role="psychologist">
-                    <span
-                        class="role-tab-icon bg-gray-100 w-9 h-9 rounded-xl flex items-center justify-center text-lg shrink-0">🧠</span>
-                    <div>
-                        <div class="font-black text-sm uppercase tracking-wide">Психолог</div>
-                        <div class="text-xs text-gray-500 font-normal">Демонструє КПТ-техніки</div>
-                    </div>
-                </button>
-            </div>
-
-            <!-- Chat window -->
-            <div class="bg-black rounded-[2rem] overflow-hidden shadow-2xl">
-                <!-- Status bar -->
-                <div class="flex items-center gap-3 px-6 py-4 border-b border-white/10">
-                    <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
-                    <span id="ai-status-label" class="text-white font-bold text-sm">Супервізор активний</span>
-                    <span id="ai-status-sub" class="text-gray-500 text-xs ml-auto">ШІ-асистент курсу</span>
+            <div class="flex items-center gap-4 mb-12">
+                <div class="text-4xl shrink-0">⚖️</div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-black">Правова основа та стандарти професії</h2>
+                    <p class="text-gray-400 mt-1">Ми дбаємо про чистоту професії — тому чесно говоримо про правові межі компетентностей</p>
                 </div>
-                <!-- Viewport with Messages and Typing indicator inside it to stabilize total card height -->
-                <div id="chat-viewport" class="px-6 py-6 space-y-4 overflow-y-auto">
-                    <div id="chat-messages" class="space-y-4"></div>
-                    <!-- Typing indicator (inside viewport, but stable) -->
-                    <div id="ai-typing" class="opacity-0 pointer-events-none">
-                        <div class="bg-gray-800 rounded-2xl px-4 py-3 flex gap-1.5 items-center">
-                            <span class="typing-dot"></span>
-                            <span class="typing-dot"></span>
-                            <span class="typing-dot"></span>
+            </div>
+
+            <!-- Two columns -->
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Left: who -->
+                <div class="bg-gray-800 rounded-3xl p-8 border border-gray-700">
+                    <h3 class="text-lg font-black uppercase tracking-wider text-yellow-brand mb-6">Курс призначений для:
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <div>
+                                <span class="font-bold text-white">Психологів</span>
+                                <p class="text-gray-400 text-sm mt-0.5">Спеціальність 053 «Психологія», ступінь не нижче бакалавра</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <div>
+                                <span class="font-bold text-white">Психотерапевтів</span>
+                                <p class="text-gray-400 text-sm mt-0.5">Згідно з Наказом МОЗ №958 від 26.05.2023</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <div>
+                                <span class="font-bold text-white">Лікарів-психіатрів</span>
+                                <p class="text-gray-400 text-sm mt-0.5">Спеціальність «Психіатрія» (МОЗ України)</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <div>
+                                <span class="font-bold text-white">Студентів зазначених спеціальностей</span>
+                                <p class="text-gray-400 text-sm mt-0.5">Для здобуття реальної консультативної практики ще під час навчання</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: disclaimer -->
+                <div class="bg-gray-800 rounded-3xl p-8 border border-gray-700 flex flex-col">
+                    <h3 class="text-lg font-black uppercase tracking-wider text-gray-300 mb-6">Важливо знати</h3>
+                    <div class="space-y-4 flex-1">
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl shrink-0">📋</span>
+                            <p class="text-gray-300 leading-relaxed text-sm">
+                                <strong class="text-white">Цей курс не надає первинного права на консультативну діяльність</strong>
+                                в Україні. Жоден приватний курс чи сертифікат — незалежно від тривалості — не замінює диплом державного зразка.
+                            </p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl shrink-0">🏛️</span>
+                            <p class="text-gray-300 leading-relaxed text-sm">
+                                Відповідно до <strong class="text-white">Закону України №4223-IX</strong> «Про систему охорони психічного здоров'я» (2025), право на надання послуг мають фахівці з відповідним дипломом.
+                            </p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl shrink-0">💡</span>
+                            <p class="text-gray-300 leading-relaxed text-sm">
+                                Курс є <strong class="text-white">поглибленням практичних навичок</strong> для тих, хто вже має або здобуває профільну освіту — і прагне впевнено вести клієнтів у приватній практиці.
+                            </p>
                         </div>
                     </div>
+
+                    <!-- CTA -->
+                    <div class="mt-6 pt-6 border-t border-gray-700">
+                        <button type="button" onclick="openQuestionModal()"
+                            class="w-full flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white px-5 py-3 rounded-xl font-bold text-sm transition-colors border border-white/15">
+                            💬 Не впевнені, чи підходить курс? Запитати тренера
+                        </button>
+                    </div>
                 </div>
             </div>
-
-        </div>
-    </section>
-
-    <!-- ═══════════════════════════════ PROGRAM ═══════════════════════════════ -->
-    <section id="program" class="py-24 px-6 md:px-12 bg-gray-50">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Навчальний план</h2>
-                <p class="text-gray-500 max-w-2xl mx-auto text-lg">Ми пройдемо шлях від основ комунікації до роботи зі
-                    складними розладами.</p>
-            </div>
-
-            <div class="space-y-4" id="program-accordion"></div>
-
-            <!-- Bot CTA -->
-            <div class="mt-14 flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="https://t.me/psy_school_ua_bot?start=program" target="_blank"
-                    class="inline-flex items-center gap-3 bg-black text-white px-10 py-4 rounded-2xl font-bold text-lg btn-hover">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 shrink-0" viewBox="0 0 24 24"
-                        fill="currentColor">
-                        <path
-                            d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.1 13.945l-2.94-.92c-.64-.203-.654-.64.136-.954l11.49-4.43c.532-.194 1 .13.807.58z" />
-                    </svg>
-                    Отримати програму в боті
-                </a>
-                <button type="button" onclick="openQuestionModal()"
-                    class="inline-flex items-center gap-3 bg-yellow-brand text-black px-10 py-4 rounded-2xl font-bold text-lg btn-hover border-2 border-black">
-                    💬 Задати питання тренеру
-                </button>
-            </div>
-            <p class="text-sm text-gray-400 mt-3 text-center">Бот одразу надішле повний список модулів</p>
         </div>
     </section>
 
@@ -980,155 +964,73 @@
     <section id="price" class="py-24 px-6 md:px-12 bg-white">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Вартість</h2>
-                <p class="text-gray-500 text-lg mb-6">Оберіть зручний варіант оплати</p>
                 <div
-                    class="inline-flex items-center gap-2 bg-red-50 border-2 border-red-200 text-red-700 px-6 py-3 rounded-2xl font-bold">
-                    <span class="text-lg">🔴</span>
-                    Відкрито реєстрацію — до 20 місць у групі. Старт 6 травня.
+                    class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Інвестиція у вашу практику
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Прозорі та гнучкі тарифи</h2>
+                <p class="text-gray-500 text-lg mb-6">Оберіть варіант повної оплати зі знижкою або безвідсоткову оплату частинами</p>
+                <div
+                    class="inline-flex items-center gap-2 bg-red-50 border-2 border-red-200 text-red-700 px-6 py-3 rounded-2xl font-bold text-sm">
+                    <span>🔴</span>
+                    <span>Відкрито набір: до 20 учасників у групі для якісного супервізійного контакту.</span>
                 </div>
             </div>
+
             <div class="grid md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
+                
                 <!-- Full payment -->
-                <div class="bg-white border-4 border-black p-10 rounded-[2.5rem] flex flex-col">
+                <div class="bg-white border-4 border-black p-8 sm:p-10 rounded-[2.5rem] flex flex-col shadow-xl">
                     <div class="mb-auto">
-                        <h3 class="text-2xl font-bold mb-4 italic">Повна оплата</h3>
-                        <div class="text-5xl font-black mb-2">25.000 <span class="text-xl font-bold">грн</span></div>
-                        <div
-                            class="inline-block bg-yellow-brand text-black text-xs font-black px-3 py-1 rounded-full mb-6">
-                            Економія 5.000 грн</div>
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center gap-2"><span class="text-green-600 font-bold">✓</span> Повний
-                                доступ до всіх матеріалів</li>
-                            <li class="flex items-center gap-2"><span class="text-green-600 font-bold">✓</span> Довічний
-                                доступ до ШІ-агента</li>
-                            <li class="flex items-center gap-2"><span class="text-green-600 font-bold">✓</span>
-                                Пріоритетна перевірка робіт</li>
-                            <li class="flex items-center gap-2"><span class="text-green-600 font-bold">✓</span>
-                                Сертифікат після завершення</li>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-black italic">Повна оплата</h3>
+                            <div class="bg-yellow-brand text-black text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
+                                Економія 5.000 грн
+                            </div>
+                        </div>
+                        <div class="text-4xl sm:text-5xl font-black mb-2">25 000 <span class="text-xl font-bold">грн</span></div>
+                        <p class="text-gray-400 text-xs font-bold line-through mb-6">Звичайна ціна: 30 000 грн</p>
+                        
+                        <ul class="space-y-3.5 mb-8 text-sm">
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> Повний доступ до всіх 31 модулів</li>
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> 144 академічні години та практика у парах</li>
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> Довічний доступ до записів занять</li>
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> Необмежений доступ до ШІ-тренажера 24/7</li>
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> 12+ клінічних протоколів та бланків</li>
+                            <li class="flex items-center gap-2.5"><span class="text-green-600 font-black">✓</span> Сертифікат із зазначенням годин</li>
                         </ul>
                     </div>
                     <a href="#register"
-                        class="w-full py-4 bg-yellow-brand text-black font-extrabold rounded-2xl text-center btn-hover">Обрати
-                        цей варіант</a>
+                        class="w-full py-4 bg-yellow-brand text-black font-black rounded-2xl text-center btn-hover text-base uppercase tracking-wider">
+                        Обрати повну оплату
+                    </a>
                 </div>
 
                 <!-- Installments -->
-                <div class="bg-black text-white p-10 rounded-[2.5rem] flex flex-col relative overflow-hidden">
+                <div class="bg-black text-white p-8 sm:p-10 rounded-[2.5rem] flex flex-col relative overflow-hidden shadow-2xl">
                     <div class="mb-auto">
-                        <h3 class="text-2xl font-bold mb-4 italic">Оплата частинами</h3>
-                        <div class="text-5xl font-black mb-2">5.000 <span class="text-xl font-bold">грн / міс</span>
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-black italic text-white">Оплата частинами</h3>
+                            <div class="bg-white/20 text-yellow-brand text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
+                                0% переплат
+                            </div>
                         </div>
-                        <p class="text-gray-400 mb-6 font-semibold">Разом: 30.000 грн</p>
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center gap-2 text-gray-300"><span
-                                    class="text-green-400 font-bold">✓</span> Розбиття до 6 частин</li>
-                            <li class="flex items-center gap-2 text-gray-300"><span
-                                    class="text-green-400 font-bold">✓</span> Жодних переплат з monobank</li>
-                            <li class="flex items-center gap-2 text-gray-300"><span
-                                    class="text-green-400 font-bold">✓</span> Доступ до занять поступово</li>
-                            <li class="flex items-center gap-2 text-gray-300"><span
-                                    class="text-green-400 font-bold">✓</span> Сертифікат після завершення</li>
+                        <div class="text-4xl sm:text-5xl font-black mb-2 text-yellow-brand">5 000 <span class="text-xl font-bold text-white">грн / міс</span></div>
+                        <p class="text-gray-400 text-xs font-semibold mb-6">6 рівних щомісячних платежів (Разом: 30 000 грн)</p>
+
+                        <ul class="space-y-3.5 mb-8 text-sm">
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Розбивка на 6 місяців навчання</li>
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Оплата карткою без банківських відсотків</li>
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Повний доступ до всіх занять та записів</li>
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Доступ до ШІ-тренажера 24/7</li>
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Повний комплект протоколів та бланків</li>
+                            <li class="flex items-center gap-2.5 text-gray-200"><span class="text-yellow-brand font-black">✓</span> Підсумкова сертифікація</li>
                         </ul>
                     </div>
                     <button type="button" onclick="openInstallmentModal()"
-                        class="w-full py-4 bg-white text-black font-extrabold rounded-2xl text-center btn-hover">
+                        class="w-full py-4 bg-white text-black font-black rounded-2xl text-center btn-hover text-base uppercase tracking-wider">
                         Купити частинами
                     </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══════════════════════════════ FAQ ═══════════════════════════════ -->
-    <section id="faq" class="py-24 px-6 md:px-12 bg-gray-50">
-        <div class="max-w-3xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Часті запитання</h2>
-                <p class="text-gray-500 text-lg">Відповіді на найпоширеніші питання</p>
-            </div>
-
-            <div class="space-y-3" id="faq-list">
-
-                <div
-                    class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
-                    <button
-                        class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg"
-                        aria-expanded="false">
-                        <span>Як проходять заняття — онлайн чи офлайн?</span>
-                        <span
-                            class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
-                    </button>
-                    <div class="faq-body max-h-0 overflow-hidden">
-                        <p class="px-6 pb-6 text-gray-600 leading-relaxed">Повністю онлайн. Два живі заняття на тиждень
-                            у Zoom по 2 години кожне. Усі заняття записуються — ви матимете повний доступ до архіву та
-                            зможете переглядати у зручний час. Також є закрита спільнота для учасників.</p>
-                    </div>
-                </div>
-
-                <div
-                    class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
-                    <button
-                        class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg"
-                        aria-expanded="false">
-                        <span>Що таке ШІ-агент і навіщо він мені?</span>
-                        <span
-                            class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
-                    </button>
-                    <div class="faq-body max-h-0 overflow-hidden">
-                        <p class="px-6 pb-6 text-gray-600 leading-relaxed">ШІ-агент — це ваш персональний тренажер для
-                            відпрацювання реальних консультацій у безпечному середовищі. Він може грати роль клієнта з
-                            будь-яким запитом або виступати супервізором. Доступний 24/7, не втомлюється і дає миттєвий
-                            фідбек — ідеально для формування впевненості перед реальною практикою.</p>
-                    </div>
-                </div>
-
-                <div
-                    class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
-                    <button
-                        class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg"
-                        aria-expanded="false">
-                        <span>Чи видається документ про закінчення курсу?</span>
-                        <span
-                            class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
-                    </button>
-                    <div class="faq-body max-h-0 overflow-hidden">
-                        <p class="px-6 pb-6 text-gray-600 leading-relaxed">Так. Після успішного проходження всіх модулів
-                            і здачі підсумкових робіт ви отримуєте сертифікат про закінчення курсу встановленого зразка.
-                            Він підтверджує ваш рівень знань і може слугувати додатковим аргументом для клієнтів.</p>
-                    </div>
-                </div>
-
-                <div
-                    class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
-                    <button
-                        class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg"
-                        aria-expanded="false">
-                        <span>Чи можна буде одразу брати клієнтів після курсу?</span>
-                        <span
-                            class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
-                    </button>
-                    <div class="faq-body max-h-0 overflow-hidden">
-                        <p class="px-6 pb-6 text-gray-600 leading-relaxed">Так. Програма побудована так, що вже до 4–5
-                            місяця навчання у вас є відпрацьовані кейси, розуміння етики та сотні годин практики з
-                            ШІ-тренажером. Чимало учасників починають приватну практику ще під час навчання.</p>
-                    </div>
-                </div>
-
-                <div
-                    class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
-                    <button
-                        class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg"
-                        aria-expanded="false">
-                        <span>Що якщо я пропущу заняття?</span>
-                        <span
-                            class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
-                    </button>
-                    <div class="faq-body max-h-0 overflow-hidden">
-                        <p class="px-6 pb-6 text-gray-600 leading-relaxed">Усі заняття записуються. Ви отримуєте доступ
-                            до повного архіву і можете надолужити у зручний час. Куратор допоможе не загубити темп і
-                            відповість на питання в закритому чаті.</p>
-                    </div>
                 </div>
 
             </div>
@@ -1140,65 +1042,145 @@
         <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8">
             <div class="text-6xl shrink-0">🛡️</div>
             <div>
-                <h3 class="text-2xl md:text-3xl font-black mb-3">Гарантія повернення коштів</h3>
-                <p class="text-lg font-semibold leading-relaxed">
-                    Якщо після перших <strong>5 занять</strong> (приблизно 2 тижні) ви відчуєте, що курс не відповідає
-                    вашим очікуванням — ми повернемо кошти повністю, без зайвих запитань.
-                    Ми впевнені в якості програми, тому ризик — на нашому боці.
+                <h3 class="text-2xl md:text-3xl font-black mb-3 text-black">100% Гарантія повернення коштів</h3>
+                <p class="text-base sm:text-lg font-semibold leading-relaxed text-black/90">
+                    Якщо після перших <strong>5 занять</strong> (приблизно 2 тижні навчання) ви відчуєте, що формат чи подача матеріалу вам не підходять — ми повернемо кошти у повному обсязі без зайвих запитань. 
+                    Ми впевнені в експертності програми, тому весь ризик беремо на себе.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- ═══════════════════════════════ REGISTER ═══════════════════════════════ -->
+    <!-- ═══════════════════════════════ FAQ ═══════════════════════════════ -->
+    <section id="faq" class="py-24 px-6 md:px-12 bg-gray-50">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16">
+                <div
+                    class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Часті запитання
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Відповіді на запитання</h2>
+                <p class="text-gray-500 text-lg">Усе, що потрібно знати перед стартом курсу</p>
+            </div>
+
+            <div class="space-y-3" id="faq-list">
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Як проходять заняття і скільки часу це займає?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Курс триває 6 місяців (31 заняття). Заняття відбуваються 2 рази на тиждень у Zoom у вечірній час (тривалість 90–120 хвилин). На кожному занятті поєднується структурована подача матеріалу та робота в парах у Zoom breakout rooms. Усі заняття записуються і доступні в особистому кабінеті.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Чому курс інтегративний і які методи вивчаються?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            У реальній практиці жоден клієнт не вміщується в рамки єдиної методики. Ми вивчаємо фундаментальні навички консультування (альянс, мотиваційне інтерв'ю), доказову базу КПТ (ABCDE, протоколи думок DTP), Схема-терапію (Янг), DBT-навички (Лайнен при МРО) та роботу з цінностями (ACT), щоб ви мали гнучкий арсенал під будь-який клієнтський запит.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Як працює ШІ-тренажер і чи замінює він живого тренера?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            ШІ-тренажер не замінює живого супервізора та практику з одногрупниками, а є вашим персональним тренажерним залом між заняттями. Він дозволяє 24/7 змоделювати будь-який клінічний випадок (панічна атака, нав'язливості, межовий розлад), отримати миттєвий аналіз сократівських питань та перевірити правильність застосування протоколів.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Чи зможу я почати брати клієнтів після закінчення?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Так. За умови наявності або здобуття профільної вищої освіти, практичні протоколи та відпрацьовані години дають впевненість для старту приватної практики. Більшість студентів беруть своїх перших клієнтів уже на 3–4 місяці навчання, спираючись на підтримку викладача та кураторів.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Що відбувається, якщо я пропустив онлайн-заняття?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Кожне заняття записується у високій якості та публікується в закритому каналі протягом доби. Ви зможете переглянути запис у зручний час, виконати вправу з ШІ-тренажером або в парі з одногрупником та задати запитання тренеру.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ REGISTER FORM ═══════════════════════════════ -->
     <section id="register" class="py-24 px-6 md:px-12 bg-white relative">
         <div class="max-w-3xl mx-auto">
             <div class="text-center mb-12">
-                <h2 class="text-4xl font-extrabold mb-4">Бронюйте місце в групі</h2>
-                <p class="text-gray-500">Ми зв'яжемося з вами для узгодження деталей та перевірки навичок.</p>
+                <div
+                    class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Реєстрація на 10-й потік
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-black mb-3">Забронюйте місце в групі</h2>
+                <p class="text-gray-500">Залиште контакти — ми зв'яжемося для підтвердження деталей та надішлемо перші матеріали.</p>
             </div>
 
             <form id="lead-form" class="space-y-6" novalidate>
                 <div class="grid md:grid-cols-2 gap-6">
                     <div>
-                        <label class="block text-sm font-bold uppercase mb-2">Ім'я</label>
-                        <input name="name" type="text" placeholder="Ваше ім'я" required
+                        <label class="block text-xs font-black uppercase tracking-wider mb-2">Ваше Ім'я</label>
+                        <input name="name" type="text" placeholder="Наприклад, Олена" required
                             class="w-full p-4 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base">
                     </div>
                     <div>
-                        <label class="block text-sm font-bold uppercase mb-2">Телефон</label>
+                        <label class="block text-xs font-black uppercase tracking-wider mb-2">Номер телефону</label>
                         <input name="phone" type="tel" placeholder="+380" required
                             class="w-full p-4 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base">
                     </div>
                 </div>
                 <div>
-                    <label class="block text-sm font-bold uppercase mb-2">Нік у Telegram</label>
+                    <label class="block text-xs font-black uppercase tracking-wider mb-2">Нік у Telegram</label>
                     <input name="telegram" type="text" placeholder="@your_handle" required
                         class="w-full p-4 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base">
                 </div>
                 <!-- Promo code -->
                 <div>
-                    <label class="block text-sm font-bold uppercase mb-2">Промокод <span
-                            class="font-normal normal-case text-gray-400">(необов'язково)</span></label>
+                    <label class="block text-xs font-black uppercase tracking-wider mb-2">Промокод <span
+                            class="font-normal normal-case text-gray-400">(якщо маєте)</span></label>
                     <div class="relative">
                         <input id="promo-input" name="promo" type="text" placeholder="Введіть промокод"
                             class="w-full p-4 border-2 border-gray-200 rounded-2xl focus:border-black outline-none transition-all text-base uppercase tracking-widest"
                             autocomplete="off" spellcheck="false">
                         <div id="promo-badge"
-                            class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-sm font-bold px-3 py-1 rounded-xl">
+                            class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold px-3 py-1.5 rounded-xl">
                         </div>
                     </div>
                     <p id="promo-msg" class="hidden mt-2 text-sm font-semibold"></p>
                 </div>
 
                 <button id="submit-btn" type="submit"
-                    class="w-full py-5 bg-black text-white text-xl font-black rounded-[2rem] btn-hover shadow-xl disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none">
-                    ВІДПРАВИТИ ЗАЯВКУ
+                    class="w-full py-5 bg-black text-white text-lg font-black rounded-[2rem] btn-hover shadow-xl uppercase tracking-wider disabled:opacity-60 disabled:cursor-not-allowed">
+                    Забронювати місце
                 </button>
-                <div class="flex items-center justify-center gap-2 text-sm text-gray-500 font-semibold">
+                <div class="flex items-center justify-center gap-2 text-sm text-gray-500 font-semibold text-center">
                     <span>🎁</span>
-                    <span>Одразу після заявки — <strong class="text-black">4 безкоштовних уроки</strong> у
-                        Telegram-боті</span>
+                    <span>Одразу після заявки — <strong class="text-black">4 безкоштовні уроки</strong> у Telegram-боті</span>
                 </div>
                 <p id="form-error" class="hidden text-red-600 text-sm font-semibold text-center"></p>
             </form>
@@ -1206,18 +1188,19 @@
             <!-- Success Modal -->
             <div id="success-message"
                 class="hidden fixed inset-0 flex items-center justify-center z-[100] bg-black/80 backdrop-blur-md">
-                <div class="bg-yellow-brand p-10 rounded-[3rem] text-center max-w-sm mx-4">
+                <div class="bg-yellow-brand p-10 rounded-[3rem] text-center max-w-md mx-4 border-4 border-black shadow-2xl">
                     <div class="text-6xl mb-4">🚀</div>
                     <h3 class="text-3xl font-black mb-3">Дякуємо!</h3>
-                    <p class="font-semibold mb-6">Заявка прийнята. Поки очікуєте — перейдіть у наш бот: отримайте перші
-                        4 уроки та задайте питання тренеру.</p>
+                    <p class="font-bold mb-6 text-gray-900 leading-relaxed">
+                        Вашу заявку успішно прийнято. Перейдіть у наш Telegram-бот: там на вас уже чекають 4 безкоштовні уроки та повна програма курсу.
+                    </p>
                     <div class="flex flex-col gap-3">
                         <a href="https://t.me/psy_school_ua_bot?start=lessons" target="_blank"
-                            class="bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition-colors">
+                            class="bg-black text-white px-8 py-4 rounded-2xl font-black text-base uppercase tracking-wider hover:bg-gray-800 transition-colors shadow-lg">
                             Перейти до бота →
                         </a>
                         <button onclick="document.getElementById('success-message').classList.add('hidden')"
-                            class="bg-white/60 text-black px-8 py-3 rounded-full font-bold hover:bg-white transition-colors text-sm">
+                            class="bg-black/10 text-black px-8 py-3 rounded-2xl font-bold hover:bg-black/20 transition-colors text-sm">
                             Закрити
                         </button>
                     </div>
@@ -1229,12 +1212,11 @@
     <!-- ═══════════════════════════════ INSTALLMENT MODAL ═══════════════════════════════ -->
     <div id="installment-modal"
         class="hidden fixed inset-0 flex items-center justify-center z-[150] bg-black/80 backdrop-blur-md">
-        <div class="bg-yellow-brand p-8 md:p-10 rounded-[3rem] max-w-sm w-full mx-4 relative">
+        <div class="bg-yellow-brand p-8 md:p-10 rounded-[3rem] max-w-sm w-full mx-4 relative border-4 border-black">
             <button onclick="closeInstallmentModal()"
                 class="absolute top-5 right-5 bg-black/10 hover:bg-black/20 text-black w-9 h-9 rounded-full font-black text-xl flex items-center justify-center transition-colors">×</button>
             <h3 class="text-2xl font-black mb-2">Оплата частинами</h3>
-            <p class="text-sm font-semibold mb-6 opacity-70">5 000 грн / міс × 6 місяців. Залишіть контакт — зв'яжемося.
-            </p>
+            <p class="text-sm font-semibold mb-6 opacity-80">5 000 грн / міс × 6 місяців. Залиште контакти — зв'яжемося для оформлення.</p>
             <form id="installment-form" class="space-y-4" novalidate>
                 <div>
                     <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Ім'я</label>
@@ -1252,8 +1234,8 @@
                         class="w-full p-3.5 border-2 border-black rounded-2xl bg-white focus:bg-yellow-50 outline-none transition-all text-base">
                 </div>
                 <button id="installment-btn" type="submit"
-                    class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none text-base">
-                    ВІДПРАВИТИ ЗАЯВКУ
+                    class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 text-sm uppercase tracking-wider">
+                    Відправити заявку
                 </button>
                 <p id="installment-error" class="hidden text-red-800 text-sm font-semibold text-center"></p>
             </form>
@@ -1266,15 +1248,12 @@
         <div class="bg-white p-8 md:p-10 rounded-[3rem] max-w-md w-full mx-4 relative border-4 border-black">
             <button onclick="closeQuestionModal()"
                 class="absolute top-5 right-5 bg-gray-100 hover:bg-gray-200 text-black w-9 h-9 rounded-full font-black text-xl flex items-center justify-center transition-colors">×</button>
-            <!-- Form state -->
             <div id="question-form-state">
                 <h3 class="text-2xl font-black mb-1">Задати питання тренеру</h3>
-                <p class="text-sm text-gray-500 font-semibold mb-6">Ми передамо ваше запитання тренеру — відповідь
-                    надійде особисто.</p>
+                <p class="text-sm text-gray-500 font-semibold mb-6">Валерій Андросов відповість особисто на ваше запитання.</p>
                 <form id="question-form" class="space-y-4" novalidate>
                     <div>
-                        <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Телефон або
-                            Telegram</label>
+                        <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Телефон або Telegram</label>
                         <input name="contact" type="text" placeholder="+380... або @your_handle" required
                             class="w-full p-3.5 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base">
                     </div>
@@ -1284,31 +1263,28 @@
                             class="w-full p-3.5 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base resize-none"></textarea>
                     </div>
                     <button id="question-btn" type="submit"
-                        class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none text-base">
-                        НАДІСЛАТИ ПИТАННЯ
+                        class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 text-sm uppercase tracking-wider">
+                        Надіслати питання
                     </button>
                     <p id="question-error" class="hidden text-red-600 text-sm font-semibold text-center"></p>
                 </form>
                 <div class="mt-6 pt-5 border-t border-gray-100 text-center">
-                    <p class="text-xs text-gray-400 mb-3">Або задайте питання прямо в Telegram-боті</p>
+                    <p class="text-xs text-gray-400 mb-3">Або напишіть прямо в Telegram-бот:</p>
                     <a href="https://t.me/psy_school_ua_bot?start=ask_trainer" target="_blank"
                         class="inline-flex items-center gap-2 text-sm font-bold border-2 border-gray-200 px-5 py-2.5 rounded-full hover:border-black transition-colors">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" viewBox="0 0 24 24"
-                            fill="currentColor">
-                            <path
-                                d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.1 13.945l-2.94-.92c-.64-.203-.654-.64.136-.954l11.49-4.43c.532-.194 1 .13.807.58z" />
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.1 13.945l-2.94-.92c-.64-.203-.654-.64.136-.954l11.49-4.43c.532-.194 1 .13.807.58z" />
                         </svg>
                         Відкрити бот
                     </a>
                 </div>
             </div>
-            <!-- Success state -->
             <div id="question-success-state" class="hidden text-center py-4">
                 <div class="text-5xl mb-4">✅</div>
                 <h3 class="text-2xl font-black mb-2">Питання надіслано!</h3>
                 <p class="text-gray-600 font-semibold mb-6">Тренер відповість особисто протягом 24 годин.</p>
                 <button onclick="closeQuestionModal()"
-                    class="bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition-colors">
+                    class="bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition-colors text-sm">
                     Закрити
                 </button>
             </div>
@@ -1316,55 +1292,380 @@
     </div>
 
     <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
-    <footer class="py-12 px-6 md:px-12 border-t border-gray-100">
+    <footer class="py-12 px-6 md:px-12 border-t border-gray-200 bg-white">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <div class="flex items-center gap-3 opacity-50">
+            <div class="flex items-center gap-3">
                 <img src="logo.svg" alt="ШПК" class="h-8 w-auto">
-                <div class="text-xs font-bold uppercase tracking-widest">© 2026 ШПК. Усі права захищені.</div>
+                <div class="text-xs font-bold uppercase tracking-widest text-gray-500">© 2026 Школа психологічного консультування. Усі права захищені.</div>
             </div>
-            <div class="flex gap-6 text-sm font-bold uppercase">
-                <a href="/privacy.html" class="hover:underline">Політика приватності</a>
-                <a href="/offer.html" class="hover:underline">Договір оферти</a>
+            <div class="flex gap-6 text-xs font-bold uppercase tracking-wider text-gray-600">
+                <a href="/privacy.html" class="hover:text-black transition-colors">Політика конфіденційності</a>
+                <a href="/offer.html" class="hover:text-black transition-colors">Договір публічної оферти</a>
             </div>
         </div>
     </footer>
 
     <!-- ═══════════════════════════════ SCRIPTS ═══════════════════════════════ -->
     <script>
-        // ─── AI Chat demo ────────────────────────────────────────────────────
+        // ─── Program Data (4 Blocks, 31 Topics based on program.md) ───────────
+        const courseBlocks = [
+            {
+                id: "block-1",
+                num: "01",
+                title: "Основи психологічного консультування",
+                subtitle: "Базові принципи, навички контакту і виявлення суті запиту. Застосовується в рамках будь-якого підходу.",
+                count: "5 занять",
+                badge: "Фундамент практики",
+                topics: [
+                    {
+                        num: "Тема 1",
+                        title: "Базові принципи та схема сесії",
+                        badge: "Альянс & Межі",
+                        desc: "Роль консультанта і межі відповідальності. Чому жоден метод не є єдиною істиною. Критерій практика. Терапевтичний альянс (Борден): три компоненти. Амбівалентність і мотиваційне інтерв'ювання. П'ять етапів консультативної сесії."
+                    },
+                    {
+                        num: "Тема 2",
+                        title: "Встановлення контакту",
+                        badge: "Рапорт & Емпатія",
+                        desc: "Що клієнт несе ще до першого слова: надія, страх, невідомість. Три рівні налаштування: тіло, мовлення, цінності. Ефект хамелеона (Chartrand & Bargh). Підтримуюче слухання. Активне слухання. Відображення почуттів: технічне та емпатичне."
+                    },
+                    {
+                        num: "Тема 3",
+                        title: "Виявлення суті запиту",
+                        badge: "Діагностика запиту",
+                        desc: "Чому перший запит — рідко справжня проблема. Межі компетенції та скерування. Емоційний маркер як компас. Три фази пошуку: розширення, звуження, перевірка. Запитання «навіщо?» проти «чому?». Спостереження: обличчя, тіло, голос, мовчання. Контрперенесення і чотири запитання для самоперевірки."
+                    },
+                    {
+                        num: "Тема 4",
+                        title: "Другий план і дезадаптивні установки",
+                        badge: "Глибинні переконання",
+                        desc: "Перший і другий план. Вторинна вигода. Три рівні переконань: автоматичні думки, проміжні правила, глибинні схеми (Бек, Янг). Мовні маркери установок. Практична послідовність виявлення. Позиція дослідження замість «зламування»."
+                    },
+                    {
+                        num: "Практикум",
+                        title: "Практичне заняття — Вправи блоку 1",
+                        badge: "Інтенсивна практика",
+                        desc: "Заняття повністю присвячене практиці та відпрацюванню 6 ключових технік: «Схема за реченнями», «Ціна і захист», «Що насправді важливо», «Діалог з установкою», «Найкраща версія себе», «Перший крок»."
+                    }
+                ]
+            },
+            {
+                id: "block-2",
+                num: "02",
+                title: "Перехід до корекційної роботи",
+                subtitle: "Місток між розумінням проблеми і безпосередньою роботою з нею.",
+                count: "3 заняття",
+                badge: "Корекційні стратегії",
+                topics: [
+                    {
+                        num: "Тема 5",
+                        title: "Формування образу бажаного результату",
+                        badge: "ACT & Цінності",
+                        desc: "«Рух від» і «рух до»: дві мотиваційні структури. Від симптому до цінностей (ACT). П'ять ознак добре сформованої цілі. Ресурси. Мінімум і оптимум. Амбівалентність цілі. Різниця між метою і побажанням. Терапевтична домовленість."
+                    },
+                    {
+                        num: "Тема 6",
+                        title: "Рівні корекційної роботи",
+                        badge: "Мультимодальність",
+                        desc: "Принцип відповідності рівнів. Оточення і контекст. Поведінка. Здібності і самоефективність (Бандура): три шляхи до змін. Переконання і цінності: шість патернів ірраціональних установок (Елліс). Ідентичність: наративний підхід, «виняткові епізоди». Сенс: Франкл, ACT. Запитання-зонди для визначення рівня."
+                    },
+                    {
+                        num: "Тема 7",
+                        title: "Сократівські запитання",
+                        badge: "Майстерність інтервенцій",
+                        desc: "Механізм дії: когнітивне дистанціювання. Шість типів запитань: уточнюючі, перевірка доказів, альтернативні перспективи, наслідки і функція, перевірка узагальнень, метазапитання. Принцип продуктивного дискомфорту. Типові помилки: замаскована атака, «правильна відповідь», допит замість діалогу."
+                    }
+                ]
+            },
+            {
+                id: "block-3",
+                num: "03",
+                title: "Основи КПТ (Когнітивно-поведінкова терапія)",
+                subtitle: "Модель, інструменти, протокол. Доказовий підхід до роботи з думками і поведінкою.",
+                count: "10 занять",
+                badge: "Доказовий протокол",
+                topics: [
+                    {
+                        num: "Тема 8",
+                        title: "КПТ-модель: ABC, ієрархія переконань, когнітивний трикутник",
+                        badge: "Модель ABCDE",
+                        desc: "Три хвилі КПТ. Наївна модель проти КПТ-моделі. Компоненти ABC. Когнітивний трикутник: думки ↔ емоції ↔ поведінка. Три рівні переконань. Розширена модель ABCDE. Чому автоматичні думки такі переконливі. Психоедукація як перший крок."
+                    },
+                    {
+                        num: "Тема 9",
+                        title: "Когнітивні спотворення",
+                        badge: "8 типів спотворень",
+                        desc: "Еволюційне підґрунтя. Зв'язок зі схемами. Алгоритм виявлення. Вісім спотворень: персоналізація, дихотомічне мислення, вибіркове абстрагування, довільний висновок та афективна логіка, генералізація та ярлики, катастрофізація, апеляція до минулого, долженствування. Зв'язок спотворень із розладами. Як говорити клієнту про його спотворення."
+                    },
+                    {
+                        num: "Тема 10",
+                        title: "КПТ-оцінка: перше інтерв'ю",
+                        badge: "Клінічне інтерв'ю",
+                        desc: "Вісім блоків: біографія, характер проблем, поточна ситуація, стресостійкість, здатність до інтроспекції, готовність до альтернатив, лінія часу, ролі і ресурси. Принцип дискретності формулювань. Безпекова оцінка. Типові помилки."
+                    },
+                    {
+                        num: "Тема 11",
+                        title: "Підготовка до терапії і симптоми-мішені",
+                        badge: "Концептуалізація 5P",
+                        desc: "Концептуалізація випадку (5P). Психоедукація: ABC мовою клієнта, структура терапії, очікування. Терапевтичний контракт. П'ять категорій симптомів-мішеней. П'ять принципів вибору пріоритетів. Домашні завдання: введення, типи, невиконання як матеріал."
+                    },
+                    {
+                        num: "Тема 12",
+                        title: "Когнітивні техніки, частина 1",
+                        badge: "Протокол DTP",
+                        desc: "Протокол дисфункціональних думок (DTP): шість колонок, відсоток довіри, спрощена версія, типові помилки. Управління силою переконання. Правдоподібне переформулювання: семикроковий алгоритм. Декатастрофізація: п'ять кроків, три сценарії, реалістичний найгірший варіант."
+                    },
+                    {
+                        num: "Тема 13",
+                        title: "Когнітивні техніки, частина 2",
+                        badge: "Реструктуризація",
+                        desc: "Когнітивна реатрибуція: «пиріг відповідальності», докази за і проти. Переформулювання (релабелінг): три типи. Мережевий аналіз: схема-дерево підтримуючих переконань. Аналіз вигод та витрат. Когнітивний синтез і щоденник доказів. Континуум. Опитування."
+                    },
+                    {
+                        num: "Тема 14",
+                        title: "Поведінкові техніки, частина 1",
+                        badge: "Поведінкова активація",
+                        desc: "Коли поведінкові техніки є першочерговими. Поведінкова активація: спіраль уникнення, моніторинг активностей, планування, шкали задоволення і майстерності. Регуляція стану: діафрагмальне дихання, прогресивна м'язова релаксація. Градуйовані завдання: принцип градієнту, ієрархія, точка відкату."
+                    },
+                    {
+                        num: "Тема 15",
+                        title: "Поведінкові техніки, частина 2",
+                        badge: "Експозиційні техніки",
+                        desc: "Систематична десенсибілізація та in vivo експозиція: звикання проти інгібіторного навчання, ієрархія, безпекова поведінка. Інтероцептивна експозиція при паніці. Когнітивна репетиція: три типи, алгоритм. Рольова гра: поведінкова репетиція, зворотна роль, занурення в роль ресурсного персонажа."
+                    },
+                    {
+                        num: "Тема 15а",
+                        title: "Шкали в КПТ",
+                        badge: "Калібрування шкал",
+                        desc: "Проблема некаліброваної шкали. Якірні точки: чому «5 з 10» — це норма, а не «погано». Три різні шкали, які плутають: дистрес, реальна загроза, самоефективність. Шість застосувань шкал. Двостороння оцінка. Як побудувати персоналізовану шкалу."
+                    },
+                    {
+                        num: "Тема 16",
+                        title: "Структура сесії, протокол і контекст у КПТ",
+                        badge: "Архітектура терапії",
+                        desc: "Сім елементів сесії, типові пастки, проблема «останніх десяти хвилин». П'ять фаз курсу. Відстеження прогресу. Розрив і відновлення альянсу. Профілактика рецидивів. Завершення терапії. Чотири виміри контексту, «заморожені адаптації». Психологічна гнучкість як мета."
+                    }
+                ]
+            },
+            {
+                id: "block-4",
+                num: "04",
+                title: "Клінічні кейси: Розлади особистості та симптоматика",
+                subtitle: "Від структури особистості (DSM-5 / МКХ-11) до конкретних розладів, протоколів та супервізії.",
+                count: "13 занять",
+                badge: "Клінічна практика",
+                topics: [
+                    {
+                        num: "Тема 17",
+                        title: "Розлади особистості: вступ і Схема-терапія",
+                        badge: "Янг · Схеми & Режими",
+                        desc: "Критерії DSM-5 і МКХ-11. Три кластери. Специфіка терапевтичного альянсу: тривалість, межі, контрперенесення. Введення в Схема-терапію (Янг): ранні дезадаптивні схеми, режими, обмежене батьківство. Дименсіональний підхід МКХ-11 проти категоріального DSM-5."
+                    },
+                    {
+                        num: "Тема 18",
+                        title: "Межовий розлад особистості (МРО)",
+                        badge: "DBT · Лайнен",
+                        desc: "Клінічна картина: нестабільність ідентичності, страх покинення, імпульсивність, афективна нестійкість, селфхарм. Діалектично-поведінкова терапія (DBT, Лайнен): чотири модулі навичок. Схема-терапія при МРО. Робота з суїцидальним ризиком. Межі і структура. Контрперенесення."
+                    },
+                    {
+                        num: "Тема 19",
+                        title: "Нарцисичний розлад особистості (НРО)",
+                        badge: "Грандіозний & Уразливий",
+                        desc: "Клінічна картина: грандіозність, потреба у визнанні, дефіцит емпатії. Грандіозний і уразливий типи. Компенсація дефектної самооцінки. Схеми: дефектність, недосяжні стандарти, право на особливе. Знецінення терапевта, ідеалізація. Робота з нарцисичною травмою."
+                    },
+                    {
+                        num: "Тема 20",
+                        title: "Уникаючий і залежний розлади особистості",
+                        badge: "Кластер C · Автономія",
+                        desc: "Уникаючий РО: соціальне гальмування, відчуття неадекватності, диференціація з соціальною тривогою. Залежний РО: надмірна потреба в опіці, страх самостійності, ризик залежності від терапевта. Спільна динаміка Кластера C. Поетапна експозиція і побудова автономії."
+                    },
+                    {
+                        num: "Тема 21",
+                        title: "Обсесивно-компульсивний розлад особистості",
+                        badge: "ОКРО проти ОКР",
+                        desc: "Перфекціонізм, ригідність, надмірний контроль, правила. Ключова диференціація: ОКРО проти ОКР — чому це принципово різні стани! Схеми: недосяжні стандарти, каральність, емоційна загальмованість. Робота з ригідністю."
+                    },
+                    {
+                        num: "Тема 22",
+                        title: "Кластер A: параноїдний, шизоїдний, шизотиповий",
+                        badge: "Кластер A",
+                        desc: "Параноїдний РО (підозрілість, альянс на прозорості). Шизоїдний РО (відстороненість, реалістичні цілі). Шизотиповий РО (магічне мислення, диференціація зі шизофренією). Специфіка Кластера A: низька мотивація до терапії."
+                    },
+                    {
+                        num: "Тема 23",
+                        title: "Антисоціальний і гістріонний розлади особистості",
+                        badge: "Межі & Фасад",
+                        desc: "Антисоціальний РО: порушення прав інших, брак каяття; диференціація АСРО, психопатія, соціопатія; коли терапія протипоказана. Гістріонний РО: драматизація, потреба в увазі, спокуса; робота з реальними потребами за фасадом."
+                    },
+                    {
+                        num: "Тема 24",
+                        title: "КПТ при депресії",
+                        badge: "Тріада Бека & Активація",
+                        desc: "Когнітивна тріада Бека. Симптоми-мішені: афективні, мотиваційні, когнітивні, фізіологічні. Поведінкова активація як першочерговий інструмент. Оцінка суїцидального ризику. Робота з ангедонією. Профілактика рецидивів (MBCT)."
+                    },
+                    {
+                        num: "Тема 25",
+                        title: "КПТ при тривожних розладах",
+                        badge: "ГТР & Соцтривога",
+                        desc: "ГТР: модель хронічної тривоги, нетолерантність до невизначеності, метакогніції. Соціальна тривога: модель Кларка і Веллса, самофокусована увага, безпекова поведінка. Експозиційне ядро роботи."
+                    },
+                    {
+                        num: "Тема 26",
+                        title: "КПТ при панічному розладі і фобіях",
+                        badge: "Паніка & Фобії",
+                        desc: "Модель паніки Кларка: катастрофічна інтерпретація тілесних відчуттів. Інтероцептивна експозиція. Специфічні фобії: ієрархія і десенсибілізація. Агорафобія. Пастки релаксації як безпекової поведінки."
+                    },
+                    {
+                        num: "Тема 27",
+                        title: "КПТ при ОКР",
+                        badge: "ERP Протокол",
+                        desc: "Модель нав'язливостей: думка → інтерпретація → тривога → ритуал. Відмінність обсесії від нав'язливих думок. ERP (експозиція з попередженням реакції) — золотий стандарт. Робота з ментальними ритуалами."
+                    },
+                    {
+                        num: "Тема 28",
+                        title: "КПТ при ПТСР і суїцидальній загрозі",
+                        badge: "ПТСР · Фоа · Суїцид",
+                        desc: "ПТСР: травма-фокусована КПТ, протокол тривалої експозиції (Фоа), огляд EMDR. Провина вцілілого. Суїцидальна загроза: 4-рівнева оцінка ризику (думки, план, засоби, історія), безпековий план, дії в гострій ситуації."
+                    },
+                    {
+                        num: "Тема 29",
+                        title: "Самодопомога терапевта, супервізія і завершення курсу",
+                        badge: "Супервізія & Етика",
+                        desc: "Профілактика вигорання: ознаки, механізми. Чому особиста терапія — обов'язкова умова. Форми і функції супервізії. Межі між роботою і життям. Вторинна травматизація (vicarious trauma). Підсумкова сертифікація."
+                    }
+                ]
+            }
+        ];
+
+        // Render Program Tabs and Topics
+        let currentBlockIndex = 0;
+
+        function renderProgram() {
+            const tabsContainer = document.getElementById('block-tabs-container');
+            const blockInfo = document.getElementById('active-block-info');
+            const accordion = document.getElementById('topics-accordion');
+
+            // Render Tab Buttons
+            tabsContainer.innerHTML = courseBlocks.map((b, idx) => `
+                <button onclick="switchBlock(${idx})" 
+                    class="block-tab-btn text-left p-5 rounded-2xl border-2 ${idx === currentBlockIndex ? 'active' : 'bg-white border-gray-200 hover:border-black'}">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="block-badge text-xs font-black px-2.5 py-1 rounded-lg ${idx === currentBlockIndex ? 'bg-yellow-brand text-black' : 'bg-gray-100 text-gray-700'}">
+                            Блок ${b.num}
+                        </span>
+                        <span class="text-xs font-bold ${idx === currentBlockIndex ? 'text-yellow-brand' : 'text-gray-400'}">${b.count}</span>
+                    </div>
+                    <h4 class="font-extrabold text-sm sm:text-base leading-snug">${b.title}</h4>
+                </button>
+            `).join('');
+
+            // Render Active Block Info
+            const cur = courseBlocks[currentBlockIndex];
+            blockInfo.innerHTML = `
+                <div>
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="bg-black text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">Блок ${cur.num}</span>
+                        <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">${cur.count}</span>
+                    </div>
+                    <h3 class="text-2xl font-black text-black mb-1">${cur.title}</h3>
+                    <p class="text-gray-600 text-sm max-w-2xl">${cur.subtitle}</p>
+                </div>
+                <div class="shrink-0">
+                    <span class="inline-block bg-yellow-brand text-black text-xs font-black uppercase tracking-wider px-4 py-2 rounded-xl shadow-sm">
+                        ${cur.badge}
+                    </span>
+                </div>
+            `;
+
+            // Render Topics
+            accordion.innerHTML = cur.topics.map((t, tIdx) => `
+                <div class="topic-accordion-item ${tIdx === 0 ? 'active' : ''}">
+                    <button class="topic-trigger w-full flex items-center justify-between p-5 sm:p-6 text-left cursor-pointer" onclick="toggleTopic(this)">
+                        <div class="flex items-center gap-3 sm:gap-4 pr-4">
+                            <span class="w-10 h-10 rounded-xl bg-gray-100 text-black flex items-center justify-center font-black text-xs shrink-0">
+                                ${t.num.replace('Тема ', '')}
+                            </span>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2 mb-1">
+                                    <span class="text-xs font-bold text-gray-400 uppercase tracking-wider">${t.num}</span>
+                                    <span class="bg-gray-100 text-gray-700 text-[10px] font-extrabold px-2 py-0.5 rounded-md">${t.badge}</span>
+                                </div>
+                                <h4 class="text-base sm:text-lg font-extrabold text-black leading-snug">${t.title}</h4>
+                            </div>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-sm font-black shrink-0 transition-transform duration-300 topic-icon">
+                            ${tIdx === 0 ? '−' : '+'}
+                        </div>
+                    </button>
+                    <div class="topic-body overflow-hidden transition-all duration-300" style="max-height: ${tIdx === 0 ? '300px' : '0px'}">
+                        <p class="px-6 pb-6 text-gray-600 text-sm leading-relaxed border-t border-gray-100 pt-4">
+                            ${t.desc}
+                        </p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function switchBlock(idx) {
+            currentBlockIndex = idx;
+            renderProgram();
+        }
+
+        function toggleTopic(btn) {
+            const item = btn.closest('.topic-accordion-item');
+            const body = item.querySelector('.topic-body');
+            const icon = item.querySelector('.topic-icon');
+            const isOpen = item.classList.contains('active');
+
+            // Close siblings in active block
+            document.querySelectorAll('.topic-accordion-item').forEach(other => {
+                other.classList.remove('active');
+                other.querySelector('.topic-body').style.maxHeight = '0px';
+                other.querySelector('.topic-icon').textContent = '+';
+            });
+
+            if (!isOpen) {
+                item.classList.add('active');
+                body.style.maxHeight = body.scrollHeight + 'px';
+                icon.textContent = '−';
+            }
+        }
+
+        // Initialize Program
+        renderProgram();
+
+        // ─── AI Chat Demo ────────────────────────────────────────────────────
         const AI_CHATS = {
             supervisor: {
                 label: 'Супервізор активний',
                 messages: [
-                    { from: 'you', text: 'Як працювати з клієнтом, який постійно каже "мені завжди не щастить"?' },
-                    { from: 'ai', text: 'Це класичне когнітивне викривлення — глобальне наклеювання ярликів. Ключ: сократівське питання.', label: '🎓 Супервізор' },
-                    { from: 'ai', text: 'Спитайте: "Наведіть хоча б один маленький приклад, коли вам таки щастило?" Навіть незначний.', label: '🎓 Супервізор' },
-                    { from: 'you', text: 'А якщо клієнт справді не може нічого пригадати?' },
-                    { from: 'ai', text: '"Ви сьогодні прийшли на сесію. Це теж невдача?" — Маленькі виключення руйнують абсолютизацію м\'яко, без спротиву.', label: '🎓 Супервізор' },
-                    { from: 'ai', text: '✓ Техніка: виявлення виключень. Домашнє завдання: попросити клієнта записувати 1 позитивний факт на день.', label: '📋 Фідбек', accent: true },
+                    { from: 'you', text: 'Клієнт каже "я повний невдаха і мені ніколи не щастить". З чого почати?' },
+                    { from: 'ai', text: 'Це класична надгенералізація та дихотомічне мислення. Перший крок — не сперечатися, а використати сократівське запитання.', label: '🎓 Супервізор' },
+                    { from: 'ai', text: 'Запитайте: «Чи був хоча б один випадок за останній місяць, де ситуація пішла не за найгіршим сценарієм?»', label: '🎓 Супервізор' },
+                    { from: 'you', text: 'А якщо клієнт наполягає, що все було суцільною катастрофою?' },
+                    { from: 'ai', text: '«Ви знайшли сили прийти сьогодні на сесію. Що це говорить про вашу здатність діяти навіть у кризі?» — так ми показуємо винятки м\'яко, без тиску.', label: '🎓 Супервізор' },
+                    { from: 'ai', text: '✓ Техніка: Сократівське дослідження винятків. Наступний крок: протокол DTP (6 колонок).', label: '📋 Супервізійний фідбек', accent: true },
                 ]
             },
             client: {
-                label: 'Клієнт — симуляція сесії',
+                label: 'Клієнт — моделювання панічної атаки',
                 messages: [
-                    { from: 'ai', text: 'Я весь час думаю, що щось станеться з моїми дітьми. Не можу зупинити ці думки. Вже місяць нормально не сплю...', label: '👤 Клієнт · 34 роки · тривожність' },
-                    { from: 'you', text: 'Коли ці думки зʼявляються найчастіше?' },
-                    { from: 'ai', text: 'Ввечері, коли діти вже сплять. Я встаю перевіряти по кілька разів за ніч.', label: '👤 Клієнт' },
-                    { from: 'you', text: 'Що саме ви боїтеся виявити, коли заходите?' },
-                    { from: 'ai', text: '...Що їх немає. Що щось сталося, поки я спав.', label: '👤 Клієнт' },
-                    { from: 'ai', text: '✓ Ви виявили ключовий страх клієнта. Наступний крок: АВС-аналіз та перевірка реалістичності думки.', label: '📋 Фідбек', accent: true },
+                    { from: 'ai', text: 'Серце раптово калатає так, ніби зараз вистрибне... Мені здається, це інфаркт і я зараз знепритомнію...', label: '👤 Клієнт · 29 років · панічний розлад' },
+                    { from: 'you', text: 'Я поруч з вами. Зробіть плавний видих. Скільки секунд триває це відчуття?' },
+                    { from: 'ai', text: 'Хвилини дві... Руки тремтять, у грудях стискає...', label: '👤 Клієнт' },
+                    { from: 'you', text: 'Згадайте: чи перевіряли ви серце у лікаря раніше? Що казали результати?' },
+                    { from: 'ai', text: 'Казали, що ЕКГ в нормі... Але відчуття зараз такі реальні!', label: '👤 Клієнт' },
+                    { from: 'ai', text: '✓ Ви успішно перевели фокус на факти та знизили катастрофізацію. Далі — інтероцептивна експозиція.', label: '📋 Аналіз сесії', accent: true },
                 ]
             },
             psychologist: {
-                label: 'Психолог — демонстрація',
+                label: 'Психолог — еталонна КПТ-інтервенція',
                 messages: [
-                    { from: 'you', text: 'Мене звільнили. Я повний невдаха.' },
-                    { from: 'ai', text: 'Це боляче — втратити роботу. Розкажіть: що саме сталося?', label: '🧠 Психолог' },
-                    { from: 'you', text: 'Скоротили відділ, але залишили інших — значить я найгірший.' },
-                    { from: 'ai', text: '"Скоротили відділ, залишили інших → я найгірший." Як ви прийшли до цього висновку?', label: '🧠 Психолог' },
-                    { from: 'you', text: 'Ну... не знаю. Здається логічним.' },
-                    { from: 'ai', text: 'Чи знаєте ви особисто, за якими критеріями обирали? Або це ваше припущення?', label: '🧠 Психолог' },
-                    { from: 'ai', text: '✓ Техніка сократівських питань: замість заперечення — дослідження разом. Клієнт сам доходить до висновку.', label: '📋 Техніка', accent: true },
+                    { from: 'you', text: 'Мене не підвищили на роботі. Я бездарний спеціаліст і більше нічого не досягну.' },
+                    { from: 'ai', text: 'Цілком природно відчувати розчарування після відмови. Але давайте разом розглянемо ланцюжок думок.', label: '🧠 Психолог' },
+                    { from: 'you', text: 'А що тут розглядати? Якщо не підвищили — значить гірший за інших.' },
+                    { from: 'ai', text: 'Чи траплялося, що успішні фахівці отримували відмову через внутрішні обмеження компанії чи бюджет? Які ще є пояснення, крім вашої "бездарності"?', label: '🧠 Психолог' },
+                    { from: 'ai', text: '✓ Застосовано техніку когнітивної реатрибуції («пиріг відповідальності»). Клієнт бачить ширший контекст.', label: '📋 Демонстрація', accent: true },
                 ]
             }
         };
@@ -1372,7 +1673,7 @@
         let aiTimer = null;
 
         function typingDelay(text) {
-            return Math.min(Math.max(text.length * 22, 700), 1800);
+            return Math.min(Math.max(text.length * 20, 600), 1600);
         }
 
         function runChat(role) {
@@ -1387,13 +1688,12 @@
             typing.classList.add('opacity-0');
             statusL.textContent = chat.label;
 
-            let delay = 400;
+            let delay = 350;
 
             chat.messages.forEach((msg) => {
                 const isAI = msg.from === 'ai';
 
                 if (isAI) {
-                    // show typing indicator
                     setTimeout(() => {
                         typing.classList.remove('opacity-0');
                         vp.scrollTop = vp.scrollHeight;
@@ -1408,20 +1708,20 @@
                     wrap.className = `chat-msg flex ${isAI ? 'justify-start' : 'justify-end'}`;
 
                     const bubble = document.createElement('div');
-                    bubble.className = `max-w-[82%]`;
+                    bubble.className = `max-w-[85%]`;
 
                     if (msg.label) {
                         const lbl = document.createElement('div');
-                        lbl.className = `text-xs font-bold mb-1 px-1 ${isAI ? 'text-left' : 'text-right'} ${msg.accent ? 'text-green-400' : 'text-gray-500'}`;
+                        lbl.className = `text-[11px] font-black uppercase mb-1 px-1 ${isAI ? 'text-left' : 'text-right'} ${msg.accent ? 'text-yellow-brand' : 'text-gray-400'}`;
                         lbl.textContent = msg.label;
                         bubble.appendChild(lbl);
                     }
 
                     const txt = document.createElement('div');
                     txt.className = isAI
-                        ? (msg.accent ? 'bg-green-900/40 text-green-300 border border-green-700/40' : 'bg-gray-800 text-white')
+                        ? (msg.accent ? 'bg-yellow-brand/10 text-yellow-brand border border-yellow-brand/30' : 'bg-gray-800 text-white')
                         + ' rounded-2xl rounded-tl-sm px-4 py-3 text-sm leading-relaxed'
-                        : 'bg-yellow-brand text-black rounded-2xl rounded-tr-sm px-4 py-3 text-sm leading-relaxed font-medium';
+                        : 'bg-yellow-brand text-black rounded-2xl rounded-tr-sm px-4 py-3 text-sm leading-relaxed font-semibold';
                     txt.textContent = msg.text;
                     bubble.appendChild(txt);
                     wrap.appendChild(bubble);
@@ -1431,11 +1731,10 @@
                     vp.scrollTop = vp.scrollHeight;
                 }, delay);
 
-                delay += isAI ? 500 : 900;
+                delay += isAI ? 600 : 900;
             });
 
-            // loop
-            aiTimer = setTimeout(() => runChat(role), delay + 3000);
+            aiTimer = setTimeout(() => runChat(role), delay + 4000);
         }
 
         // Tab switching
@@ -1470,113 +1769,7 @@
         const aiSection = document.getElementById('ai');
         if (aiSection) chatObserver.observe(aiSection);
 
-        // ─── Program grid (Modular Redesign) ────────────────────────────────
-        const courseModules = [
-            {
-                id: "01",
-                title: "Налагодження контакту",
-                topics: [
-                    { title: "Підлаштування під клієнта", desc: "Мистецтво активного слухання та створення атмосфери довіри через вербальні та невербальні техніки." },
-                    { title: "Психологічний контракт", desc: "Як за перші 5 хвилин встановити межі терапії, обговорити відповідальність та очікування клієнта." },
-                    { title: "Виявлення сфер роботи", desc: "Професійний збір анамнезу та фокусування на ключовій проблемі запиту." },
-                    { title: "Невербальні реакції", desc: "Читання прихованих сигналів тіла, міміки та голосу для глибшого розуміння стану клієнта." }
-                ]
-            },
-            {
-                id: "02",
-                title: "Аналіз особистості",
-                topics: [
-                    { title: "Типи мислення та вікові норми", desc: "Особливості консультування різних вікових груп та специфіка когнітивних процесів." },
-                    { title: "Рівні розвитку особистості", desc: "Відмінності між невротичним, пограничним та психотичним рівнями функціонування." },
-                    { title: "Розлади особистості (Кластери А, В, С)", desc: "Діагностика та стратегії взаємодії з різними типами особистісних акцентуацій." },
-                    { title: "Кодекс невротика", desc: "Виявлення глибинних механізмів підтримки тривожних та нав'язливих станів." }
-                ]
-            },
-            {
-                id: "03",
-                title: "Основи когнітивного підходу",
-                topics: [
-                    { title: "Ієрархія когнітивних механізмів", desc: "Розуміння того, як автоматичні думки формують емоції та поведінку." },
-                    { title: "ABC-аналіз", desc: "Базова техніка розбору ситуацій для виявлення ірраціональних переконань." },
-                    { title: "Теорія та корекція установок", desc: "Робота з переконаннями, що обмежують розвиток та якість життя людини." },
-                    { title: "Когнітивні помилки", desc: "Техніки виявлення «катастрофізації», «чорно-білого мислення» та інших логічних викривлень." }
-                ]
-            },
-            {
-                id: "04",
-                title: "Корекційна робота",
-                topics: [
-                    { title: "Сократівські питання", desc: "Метод спрямованого відкриття, де клієнт сам знаходить логічні суперечності." },
-                    { title: "Основи коучінгової роботи", desc: "Постановка якісного результату та мотивація клієнта до змін." },
-                    { title: "Сугестивні метафори", desc: "Використання образної мови для обходу психологічного спротиву." },
-                    { title: "Домашні завдання", desc: "Проектування вправ для закріплення результатів сесії у реальному житті." }
-                ]
-            },
-            {
-                id: "05",
-                title: "Специфічна симптоматика",
-                topics: [
-                    { title: "Депресивні розлади", desc: "Протоколи роботи з апатією, втратою сенсів та низькою життєвою енергією." },
-                    { title: "Тривога та панічні атаки", desc: "Методи швидкого купірування паніки та робота з генералізованою тривогою." },
-                    { title: "ОКР та ПТСР", desc: "Специфіка роботи з нав'язливими думками та психологічними травмами." },
-                    { title: "Розлади харчової поведінки", desc: "Психологічний супровід клієнтів з анорексією, булімією та компульсивним переїданням." },
-                    { title: "Залежності та співзалежність", desc: "Основи консультування при адиктивній поведінці." }
-                ]
-            },
-            {
-                id: "06",
-                title: "Сімейне та спеціальне консультування",
-                topics: [
-                    { title: "Робота із сімейними парами", desc: "Вирішення конфліктів, відновлення комунікації та робота з кризами у стосунках." },
-                    { title: "Сексуальна дисфункція", desc: "Психологічні аспекти статевого життя та подолання бар'єрів." },
-                    { title: "Горе та втрата", desc: "Супровід клієнта через етапи проживання втрати близької людини." },
-                    { title: "Робота із болем", desc: "Психосоматика та техніки психологічного знеболення." }
-                ]
-            }
-        ];
-
-        const accordion = document.getElementById('program-accordion');
-        courseModules.forEach((mod, index) => {
-            const modEl = document.createElement('div');
-            modEl.className = `module-item ${index === 0 ? 'active' : ''}`;
-            modEl.innerHTML = `
-                <div class="module-header">
-                    <div class="flex items-center">
-                        <span class="module-number">${mod.id}</span>
-                        <div>
-                            <span class="block text-xs font-black uppercase tracking-widest text-gray-400 mb-1">Модуль</span>
-                            <h3 class="text-xl md:text-2xl font-extrabold uppercase leading-tight module-title">${mod.title}</h3>
-                        </div>
-                    </div>
-                    <div class="module-toggle">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                    </div>
-                </div>
-                <div class="module-content">
-                    <div class="module-inner pt-4">
-                        <div class="topic-grid">
-                            ${mod.topics.map(t => `
-                                <div class="topic-card">
-                                    <h4 class="font-bold text-lg mb-2 leading-snug">${t.title}</h4>
-                                    <p class="text-sm text-gray-500 leading-relaxed">${t.desc}</p>
-                                </div>
-                            `).join('')}
-                        </div>
-                    </div>
-                </div>
-            `;
-
-            modEl.querySelector('.module-header').addEventListener('click', () => {
-                const isActive = modEl.classList.contains('active');
-                // Close others
-                document.querySelectorAll('.module-item').forEach(m => m.classList.remove('active'));
-                if (!isActive) modEl.classList.add('active');
-            });
-
-            accordion.appendChild(modEl);
-        });
-
-        // ─── Mobile menu ─────────────────────────────────────────────────────
+        // ─── Mobile Menu ─────────────────────────────────────────────────────
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const bars = menuBtn.querySelectorAll('.menu-bar');
@@ -1606,7 +1799,7 @@
             link.addEventListener('click', closeMobileMenu)
         );
 
-        // ─── FAQ accordion ──────────────────────────────────────────────────
+        // ─── FAQ Accordion ───────────────────────────────────────────────────
         document.querySelectorAll('.faq-trigger').forEach(trigger => {
             trigger.addEventListener('click', () => {
                 const item = trigger.closest('.faq-item');
@@ -1614,7 +1807,6 @@
                 const icon = trigger.querySelector('.faq-icon');
                 const isOpen = trigger.getAttribute('aria-expanded') === 'true';
 
-                // Close all
                 document.querySelectorAll('.faq-item').forEach(other => {
                     other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
                     other.querySelector('.faq-body').style.maxHeight = '0px';
@@ -1629,7 +1821,7 @@
             });
         });
 
-        // ─── Certificate lightbox ───────────────────────────────────────────
+        // ─── Certificate Lightbox ────────────────────────────────────────────
         function openCert(src, caption) {
             document.getElementById('cert-lightbox-img').src = src;
             document.getElementById('cert-lightbox-img').alt = caption;
@@ -1647,7 +1839,7 @@
             if (e.target === this) closeCert();
         });
 
-        // ─── Form submission ─────────────────────────────────────────────────
+        // ─── Form Submission ─────────────────────────────────────────────────
         document.getElementById('lead-form').addEventListener('submit', async (e) => {
             e.preventDefault();
 
@@ -1657,18 +1849,15 @@
             const data = Object.fromEntries(new FormData(form).entries());
             if (validatedPromo) data.promo = validatedPromo;
 
-            console.log('[DEBUG] Form Submission Payload:', data);
-
-            // Basic client-side validation
             if (!data.name.trim() || !data.phone.trim() || !data.telegram.trim()) {
-                errEl.textContent = 'Будь ласка, заповніть усі поля.';
+                errEl.textContent = 'Будь ласка, заповніть усі обов\'язкові поля.';
                 errEl.classList.remove('hidden');
                 return;
             }
             errEl.classList.add('hidden');
 
             btn.disabled = true;
-            btn.textContent = 'Надсилаємо...';
+            btn.textContent = 'Надсилаємо заявку...';
 
             try {
                 const res = await fetch('/api/submit', {
@@ -1678,25 +1867,24 @@
                 });
 
                 const json = await res.json();
-                console.log('[DEBUG] Server Response:', json);
 
                 if (res.ok && json.success) {
                     document.getElementById('success-message').classList.remove('hidden');
                     form.reset();
                 } else {
-                    errEl.textContent = json.error || 'Сталася помилка. Спробуйте ще раз.';
+                    errEl.textContent = json.error || 'Сталася помилка при надсиланні. Спробуйте ще раз.';
                     errEl.classList.remove('hidden');
                 }
             } catch {
-                errEl.textContent = "Помилка з'єднання. Перевірте інтернет і спробуйте ще раз.";
+                errEl.textContent = "Помилка з'єднання. Перевірте інтернет та спробуйте ще раз.";
                 errEl.classList.remove('hidden');
             } finally {
                 btn.disabled = false;
-                btn.textContent = 'ВІДПРАВИТИ ЗАЯВКУ';
+                btn.textContent = 'Забронювати місце';
             }
         });
 
-        // ─── Promo Code Validation ───────────────────────────────────────────────
+        // ─── Promo Code Validation ───────────────────────────────────────────
         let validatedPromo = null;
 
         document.getElementById('promo-input').addEventListener('blur', async function () {
@@ -1720,22 +1908,20 @@
                 const json = await res.json();
 
                 if (json.valid) {
-                    console.log('[DEBUG] Promo Valid:', json.discount);
                     validatedPromo = code;
-                    badge.textContent = `✅ Знижка ${json.discount.toLocaleString('uk-UA')} грн застосована`;
-                    badge.className = 'absolute right-3 top-1/2 -translate-y-1/2 text-sm font-bold px-3 py-1 rounded-xl bg-green-100 text-green-700';
+                    badge.textContent = `✅ Знижка ${json.discount.toLocaleString('uk-UA')} грн`;
+                    badge.className = 'absolute right-3 top-1/2 -translate-y-1/2 text-xs font-black px-3 py-1.5 rounded-xl bg-green-100 text-green-800';
                     badge.classList.remove('hidden');
                     document.getElementById('promo-input').classList.remove('border-gray-200', 'border-red-400');
-                    document.getElementById('promo-input').classList.add('border-green-400');
+                    document.getElementById('promo-input').classList.add('border-green-500');
                     msg.classList.add('hidden');
                 } else {
-                    console.warn('[DEBUG] Promo Invalid:', json.reason || 'Not found');
                     validatedPromo = null;
                     badge.classList.add('hidden');
-                    document.getElementById('promo-input').classList.remove('border-gray-200', 'border-green-400');
+                    document.getElementById('promo-input').classList.remove('border-gray-200', 'border-green-500');
                     document.getElementById('promo-input').classList.add('border-red-400');
                     msg.textContent = 'Невірний або неактивний промокод.';
-                    msg.className = 'mt-2 text-sm font-semibold text-red-600';
+                    msg.className = 'mt-2 text-xs font-semibold text-red-600';
                     msg.classList.remove('hidden');
                 }
             } catch {
@@ -1743,30 +1929,30 @@
             }
         });
 
-        // Reset border on focus
         document.getElementById('promo-input').addEventListener('focus', function () {
-            this.classList.remove('border-red-400', 'border-green-400');
+            this.classList.remove('border-red-400', 'border-green-500');
             this.classList.add('border-gray-200');
             document.getElementById('promo-badge').classList.add('hidden');
             document.getElementById('promo-msg').classList.add('hidden');
             validatedPromo = null;
         });
 
-        // ─── Countdown Timer ─────────────────────────────────────────────────────
+        // ─── Countdown Timer ─────────────────────────────────────────────────
         (function () {
-            const target = new Date('2026-05-06T18:00:00+03:00');
+            const target = new Date('2026-09-14T18:00:00+03:00');
             function pad(n) { return String(n).padStart(2, '0'); }
             function tick() {
                 const diff = target - new Date();
                 if (diff <= 0) {
                     const el = document.getElementById('countdown');
-                    if (el) el.innerHTML = '<span class="text-yellow-brand font-black text-lg">🚀 Курс розпочато!</span>';
+                    if (el) el.innerHTML = '<span class="text-yellow-brand font-black text-base uppercase">🚀 Курс розпочато!</span>';
                     return;
                 }
                 const d = Math.floor(diff / 86400000);
                 const h = Math.floor((diff % 86400000) / 3600000);
                 const m = Math.floor((diff % 3600000) / 60000);
                 const s = Math.floor((diff % 60000) / 1000);
+                
                 const days = document.getElementById('countdown-days');
                 const hours = document.getElementById('countdown-hours');
                 const mins = document.getElementById('countdown-mins');
@@ -1780,7 +1966,7 @@
             setInterval(tick, 1000);
         })();
 
-        // ─── Installment Modal ────────────────────────────────────────────────────
+        // ─── Installment Modal ────────────────────────────────────────────────
         function openInstallmentModal() {
             document.getElementById('installment-modal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
@@ -1825,19 +2011,19 @@
                     closeInstallmentModal();
                     document.getElementById('success-message').classList.remove('hidden');
                 } else {
-                    errEl.textContent = json.error || 'Сталася помилка. Спробуйте ще раз.';
+                    errEl.textContent = json.error || 'Помилка надсилання.';
                     errEl.classList.remove('hidden');
                 }
             } catch {
-                errEl.textContent = "Помилка з'єднання. Перевірте інтернет і спробуйте ще раз.";
+                errEl.textContent = "Помилка з'єднання.";
                 errEl.classList.remove('hidden');
             } finally {
                 btn.disabled = false;
-                btn.textContent = 'ВІДПРАВИТИ ЗАЯВКУ';
+                btn.textContent = 'Відправити заявку';
             }
         });
 
-        // ─── Question Modal ───────────────────────────────────────────────────────
+        // ─── Question Modal ───────────────────────────────────────────────────
         function openQuestionModal() {
             document.getElementById('question-modal').classList.remove('hidden');
             document.getElementById('question-form-state').classList.remove('hidden');
@@ -1883,23 +2069,20 @@
                     document.getElementById('question-form-state').classList.add('hidden');
                     document.getElementById('question-success-state').classList.remove('hidden');
                 } else {
-                    errEl.textContent = json.error || 'Сталася помилка. Спробуйте ще раз.';
+                    errEl.textContent = json.error || 'Помилка надсилання.';
                     errEl.classList.remove('hidden');
                 }
             } catch {
-                errEl.textContent = "Помилка з'єднання. Перевірте інтернет і спробуйте ще раз.";
+                errEl.textContent = "Помилка з'єднання.";
                 errEl.classList.remove('hidden');
             } finally {
                 btn.disabled = false;
-                btn.textContent = 'НАДІСЛАТИ ПИТАННЯ';
+                btn.textContent = 'Надіслати питання';
             }
         });
-    </script>
 
-    <script>
-        // ─── Input Masks ─────────────────────────────────────────────────────────
+        // ─── Input Masks ─────────────────────────────────────────────────────
         (function () {
-            // -- Phone Mask (+380 (XX) XXX XX XX) --
             const phoneInputs = document.querySelectorAll('input[type="tel"]');
             phoneInputs.forEach(input => {
                 input.addEventListener('input', (e) => {
@@ -1907,7 +2090,6 @@
                     let oldLength = e.target.value.length;
 
                     let x = e.target.value.replace(/\D/g, '');
-                    // Ensure it starts with 380
                     if (x.length > 0 && !x.startsWith('380')) {
                         x = '380' + x;
                     }
@@ -1920,14 +2102,11 @@
                     if (x.length > 10) formatted += ' ' + x.substring(10, 12);
 
                     e.target.value = formatted.substring(0, 19);
-
-                    // Adjust cursor position if needed
                     let newLength = e.target.value.length;
                     cursorPosition = cursorPosition + (newLength - oldLength);
                     e.target.setSelectionRange(cursorPosition, cursorPosition);
                 });
 
-                // Initialize with prefix on focus
                 input.addEventListener('focus', (e) => {
                     if (!e.target.value || e.target.value === '+') {
                         e.target.value = '+380 ';
@@ -1935,12 +2114,11 @@
                 });
             });
 
-            // -- Telegram Mask (@) --
             const tgInputs = document.querySelectorAll('input[name="telegram"], input[name="contact"]');
             tgInputs.forEach(input => {
                 input.addEventListener('blur', (e) => {
                     let val = e.target.value.trim();
-                    if (val && !val.startsWith('@') && !val.includes('/') && !val.includes('t.me')) {
+                    if (val && !val.startsWith('@') && !val.includes('/') && !val.includes('t.me') && !val.startsWith('+') && !/^\d+$/.test(val)) {
                         e.target.value = '@' + val;
                     }
                 });
