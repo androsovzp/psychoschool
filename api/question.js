@@ -3,7 +3,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { contact, question } = req.body;
+  const { contact, question, course } = req.body;
 
   if (!contact || !question) {
     return res.status(400).json({ error: "Усі поля обов'язкові" });
@@ -19,10 +19,11 @@ export default async function handler(req, res) {
 
   const text = [
     '❓ Питання тренеру (з сайту)',
+    course === 'marketing' ? '📣 Сторінка: Маркетинг для психологів' : null,
     `📞 Контакт: ${contact}`,
     `💬 Питання: ${question}`,
     `🕐 ${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}`
-  ].join('\n');
+  ].filter(Boolean).join('\n');
 
   try {
     const tgRes = await fetch(

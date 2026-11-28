@@ -35,7 +35,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, phone, telegram, source, promo } = req.body;
+  const { name, phone, telegram, source, promo, course } = req.body;
 
   if (!name || !phone || !telegram) {
     return res.status(400).json({ error: "Усі поля обов'язкові" });
@@ -49,6 +49,10 @@ export default async function handler(req, res) {
     return res.status(500).json({ error: 'Серверна помилка конфігурації' });
   }
 
+  const COURSES = {
+    marketing: '📣 Курс: Маркетинг для психологів'
+  };
+  const courseLabel = COURSES[course] || '🧠 Курс: Психологічне консультування';
   const sourceLabel = source === 'installment' ? '💳 Оплата частинами' : '📋 Повна оплата';
   const promoEntry = getPromoEntry(promo);
   
@@ -63,6 +67,7 @@ export default async function handler(req, res) {
 
   const textParts = [
     '🎓 Нова заявка на курс',
+    courseLabel,
     sourceLabel,
     promoDetails,
     `👤 Ім'я: ${name}`,
@@ -94,6 +99,7 @@ export default async function handler(req, res) {
       name, 
       phone, 
       telegram, 
+      course: course || 'consulting',
       source: source || 'full', 
       promo: promo || '',
       referrer: promoEntry ? promoEntry.referrer : ''

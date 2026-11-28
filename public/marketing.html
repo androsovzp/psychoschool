@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маркетинг для психологів: стабільний потік клієнтів без втрати етики | Авторський курс</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+
+    <!-- SEO Core -->
+    <meta name="description"
+        content="Авторський курс «Маркетинг для психологів»: позиціонування, ціноутворення, особистий бренд, сайт і Google, реклама та система залучення клієнтів — з дотриманням професійної етики. 12 тижнів, 12 модулів, індивідуальні стратегічні сесії.">
+    <link rel="canonical" href="https://psycho-school.vercel.app/marketing.html">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Валерій Андросов">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:url" content="https://psycho-school.vercel.app/marketing.html">
+    <meta property="og:title" content="Маркетинг для психологів: стабільний потік клієнтів без втрати етики">
+    <meta property="og:description"
+        content="12 тижнів: від ніші й позиціонування до працюючої системи залучення клієнтів. Ціни, контент, сайт, Google, реклама, рекомендації — етично і без «інфоциганства».">
+    <meta property="og:image" content="https://psycho-school.vercel.app/cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Школа психологічного консультування">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Маркетинг для психологів: стабільний потік клієнтів без втрати етики">
+    <meta name="twitter:description"
+        content="12 тижнів, 12 модулів, 3 індивідуальні стратегічні сесії. Етичний маркетинг приватної практики.">
+    <meta name="twitter:image" content="https://psycho-school.vercel.app/cover.png">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        html { scroll-padding-top: 88px; }
+
+        .bg-yellow-brand { background-color: #FFEF00; }
+        .text-yellow-brand { color: #FFEF00; }
+        .border-yellow-brand { border-color: #FFEF00; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 85% 15%, rgba(255, 239, 0, 0.28) 0%, transparent 45%),
+                radial-gradient(circle at 10% 85%, rgba(243, 244, 246, 0.9) 0%, transparent 50%);
+        }
+
+        .ai-glow { box-shadow: 0 10px 40px rgba(255, 239, 0, 0.35); }
+
+        .btn-hover { transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1); }
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f8f9fa; }
+        ::-webkit-scrollbar-thumb { background: #1a1a1a; border-radius: 10px; }
+
+        #mobile-menu { transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+        .menu-bar { transition: transform 0.28s ease, opacity 0.2s ease; }
+        .faq-body { transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+
+        /* Program modules (native <details>) */
+        .module-item {
+            border: 1.5px solid rgba(0, 0, 0, 0.08);
+            border-radius: 1.5rem;
+            background: white;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+        .module-item:hover {
+            border-color: #1a1a1a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.04);
+        }
+        .module-item[open] {
+            border-color: #1a1a1a;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+        }
+        .module-item summary { list-style: none; cursor: pointer; }
+        .module-item summary::-webkit-details-marker { display: none; }
+        .module-item .module-icon { transition: transform 0.3s ease; }
+        .module-item[open] .module-icon { transform: rotate(45deg); }
+
+        .deliverable-card { transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease; }
+        .deliverable-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border-color: #1a1a1a;
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Маркетинг для психологів — Авторський курс",
+      "description": "12-тижневий авторський курс етичного маркетингу приватної практики для психологів: позиціонування, ціноутворення, особистий бренд, сайт і Google, реклама, рекомендації та система залучення клієнтів.",
+      "url": "https://psycho-school.vercel.app/marketing.html",
+      "image": "https://psycho-school.vercel.app/cover.png",
+      "provider": {
+        "@type": "Organization",
+        "name": "Школа психологічного консультування",
+        "url": "https://psycho-school.vercel.app/"
+      },
+      "instructor": {
+        "@type": "Person",
+        "name": "Валерій Андросов",
+        "jobTitle": "Психолог-консультант, супервізор, керівник МЦ Mental Clinic"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online",
+        "location": {
+          "@type": "VirtualLocation",
+          "name": "Zoom + закритий Telegram-чат"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "50500",
+          "priceCurrency": "UAH",
+          "name": "Повна участь у курсі",
+          "availability": "https://schema.org/InStock"
+        },
+        "inLanguage": "uk"
+      }
+    }
+    </script>
+</head>
+
+<body class="overflow-x-hidden antialiased">
+
+    <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
+    <header class="fixed w-full z-50 py-4 px-6 md:px-12 glass-card">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="/" class="flex items-center gap-3" title="Школа психологічного консультування — головна">
+                <img src="logo.svg" alt="Школа психологічного консультування" class="h-10 w-auto">
+            </a>
+
+            <nav class="hidden lg:flex gap-7 font-bold text-xs uppercase tracking-wider text-gray-700">
+                <a href="#audience" class="hover:text-black transition-colors">Для кого</a>
+                <a href="#result" class="hover:text-black transition-colors">Результат</a>
+                <a href="#program" class="hover:text-black transition-colors">Програма</a>
+                <a href="#format" class="hover:text-black transition-colors">Формат</a>
+                <a href="#ethics" class="hover:text-black transition-colors">Етика</a>
+                <a href="#author" class="hover:text-black transition-colors">Автор</a>
+                <a href="#price" class="hover:text-black transition-colors">Вартість</a>
+                <a href="#faq" class="hover:text-black transition-colors">FAQ</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#register"
+                    class="bg-black text-white px-6 py-2.5 rounded-full text-xs font-black uppercase tracking-wider btn-hover hidden sm:inline-block">Забронювати місце</a>
+
+                <button id="menu-btn" aria-label="Відкрити меню" aria-expanded="false"
+                    class="lg:hidden flex flex-col justify-center items-center gap-[5px] w-10 h-10 p-1.5 rounded-xl hover:bg-gray-100 transition-colors">
+                    <span class="menu-bar block h-0.5 w-6 bg-black"></span>
+                    <span class="menu-bar block h-0.5 w-6 bg-black"></span>
+                    <span class="menu-bar block h-0.5 w-6 bg-black"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav id="mobile-menu" class="lg:hidden fixed top-[72px] left-0 right-0 z-40 bg-white
+                border-b border-gray-200 shadow-2xl max-h-0 overflow-hidden">
+        <div class="flex flex-col py-3 px-6">
+            <a href="#audience" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Для кого</a>
+            <a href="#result" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Результат</a>
+            <a href="#program" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Програма</a>
+            <a href="#format" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Формат</a>
+            <a href="#ethics" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Етика</a>
+            <a href="#author" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Автор</a>
+            <a href="#price" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">Вартість</a>
+            <a href="#faq" class="mobile-link py-3.5 font-bold text-sm uppercase tracking-wider border-b border-gray-100">FAQ</a>
+            <a href="#register"
+                class="mobile-link my-4 bg-black text-white text-center py-3.5 rounded-2xl font-black text-sm uppercase tracking-wider">Забронювати місце</a>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+    <section class="min-h-screen hero-gradient flex flex-col justify-center pt-28 pb-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+
+            <div class="lg:col-span-7">
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <div class="inline-flex items-center gap-1.5 bg-yellow-brand text-black px-4 py-1.5 rounded-full text-xs font-black tracking-wider uppercase shadow-sm">
+                        🚀 Новий курс • Перший потік
+                    </div>
+                    <div class="inline-flex items-center gap-1.5 bg-black text-white px-4 py-1.5 rounded-full text-xs font-black tracking-wider uppercase">
+                        📅 12 тижнів
+                    </div>
+                    <div class="inline-flex items-center gap-1.5 bg-gray-100 text-gray-800 border border-gray-300 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase">
+                        🎯 Для практикуючих психологів
+                    </div>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-black leading-[1.1] mb-6 tracking-tight">
+                    Маркетинг для психологів: <br class="hidden sm:inline">
+                    <span class="bg-yellow-brand px-2 py-0.5 rounded-lg inline-block mt-1">стабільний потік клієнтів</span> без втрати етики
+                </h1>
+
+                <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-2xl leading-relaxed font-normal">
+                    Ви вже вмієте консультувати. Тепер — навчіться робити так, щоб <strong>потрібні клієнти знаходили саме вас</strong>.
+                    12 тижнів, на яких ви збудуєте позиціонування, продуктову лінійку, ціни та систему залучення — і запустите її в роботу ще під час курсу.
+                </p>
+
+                <div class="mb-8 p-4 rounded-2xl bg-white/80 border border-gray-200 backdrop-blur-sm">
+                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-2">Що опрацюємо на курсі:</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-yellow-brand/30 border border-yellow-brand text-black text-xs font-bold px-3 py-1 rounded-lg">Ніша та позиціонування</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Ціноутворення</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Особистий бренд і контент</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Сайт, Google, SEO</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Реклама Meta / Google</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Рекомендації та партнерства</span>
+                        <span class="bg-gray-100 text-gray-800 text-xs font-bold px-3 py-1 rounded-lg">Воронка, CRM, метрики</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                    <a href="#register"
+                        class="bg-yellow-brand text-black px-10 py-4 rounded-2xl font-black text-lg text-center btn-hover shadow-lg">Забронювати місце</a>
+                    <a href="#program"
+                        class="border-2 border-black bg-white text-black px-8 py-4 rounded-2xl font-bold text-lg text-center hover:bg-black hover:text-white transition-all">Дивитися програму</a>
+                </div>
+
+                <div class="bg-black text-white rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6 border border-white/10 shadow-2xl">
+                    <div class="sm:border-r border-white/15 sm:pr-6">
+                        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-yellow-brand mb-1">Набір відкрито</div>
+                        <div class="text-lg font-black">Група до 15 учасників</div>
+                        <div class="text-xs text-gray-400 mt-1">Щоб кожен отримав розбір свого кейсу</div>
+                    </div>
+                    <div class="sm:text-right">
+                        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-gray-400 mb-1">Вартість участі</div>
+                        <div class="text-2xl font-black text-yellow-brand">50 500 грн</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right: "before/after" practice card -->
+            <div class="lg:col-span-5 relative hidden md:block">
+                <div class="w-full rounded-[3rem] relative ai-glow border-4 border-black/10 bg-white p-8 lg:p-10">
+                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-5 pr-44">Ваша практика — до і після курсу</div>
+
+                    <div class="space-y-3 mb-8">
+                        <div class="flex items-start gap-3 text-sm text-gray-500">
+                            <span class="w-6 h-6 rounded-lg bg-red-100 text-red-700 flex items-center justify-center font-black text-xs shrink-0">✕</span>
+                            <span>Клієнти — «як пощастить», від знайомих</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-sm text-gray-500">
+                            <span class="w-6 h-6 rounded-lg bg-red-100 text-red-700 flex items-center justify-center font-black text-xs shrink-0">✕</span>
+                            <span>Ціна «як у всіх», страшно її підняти</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-sm text-gray-500">
+                            <span class="w-6 h-6 rounded-lg bg-red-100 text-red-700 flex items-center justify-center font-black text-xs shrink-0">✕</span>
+                            <span>Контент без системи і без записів</span>
+                        </div>
+                    </div>
+
+                    <div class="border-t-2 border-dashed border-gray-200 pt-8 space-y-3">
+                        <div class="flex items-start gap-3 text-sm font-semibold">
+                            <span class="w-6 h-6 rounded-lg bg-yellow-brand text-black flex items-center justify-center font-black text-xs shrink-0">✓</span>
+                            <span>Чітка ніша і зрозуміле «чому саме ви»</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-sm font-semibold">
+                            <span class="w-6 h-6 rounded-lg bg-yellow-brand text-black flex items-center justify-center font-black text-xs shrink-0">✓</span>
+                            <span>Обґрунтована ціна і продуктова лінійка</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-sm font-semibold">
+                            <span class="w-6 h-6 rounded-lg bg-yellow-brand text-black flex items-center justify-center font-black text-xs shrink-0">✓</span>
+                            <span>2–3 канали, які працюють, і метрики, які ви розумієте</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-sm font-semibold">
+                            <span class="w-6 h-6 rounded-lg bg-yellow-brand text-black flex items-center justify-center font-black text-xs shrink-0">✓</span>
+                            <span>План розвитку практики на 90 днів</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute -top-14 -right-6 bg-black text-white p-5 rounded-3xl shadow-2xl max-w-[210px] border border-white/10">
+                    <div class="text-2xl font-black text-yellow-brand mb-0.5">3 сесії 1:1</div>
+                    <div class="text-xs text-gray-300 font-medium">Індивідуальна стратегічна робота з автором щодо вашої практики</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ KEY STATS BAR ═══════════════════════════════ -->
+    <section class="py-16 px-6 md:px-12 bg-black text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center divide-y lg:divide-y-0 lg:divide-x divide-white/15">
+                <div class="p-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">12</div>
+                    <p class="text-gray-300 text-sm font-medium">Тижнів навчання з живими заняттями в Zoom</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">12</div>
+                    <p class="text-gray-300 text-sm font-medium">Модулів у 4 блоках: від ніші до масштабування</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">3</div>
+                    <p class="text-gray-300 text-sm font-medium">Індивідуальні стратегічні сесії з автором</p>
+                </div>
+                <div class="p-4 pt-8 lg:pt-4">
+                    <div class="text-yellow-brand text-4xl sm:text-5xl font-black mb-2">8</div>
+                    <p class="text-gray-300 text-sm font-medium">Готових інструментів вашої практики на виході</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PAINS → SOLUTIONS ═══════════════════════════════ -->
+    <section id="pains" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Чому хороших фахівців не знаходять
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Кваліфікація — це половина практики. Друга половина — щоб про вас дізналися</h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">Університет і курси вчать працювати з клієнтом. Але жоден диплом не пояснює, де цього клієнта знайти.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg shrink-0">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">«Я хороший фахівець, але клієнти приходять випадково»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Запис то густо, то пусто. Сарафанне радіо працює, але ним неможливо керувати — і незрозуміло, скільки ви заробите наступного місяця.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Система з 2–3 каналів залучення під вашу нішу, воронка «звернення → ознайомча зустріч → терапевтичний контракт» і прості метрики, щоб бачити, що працює.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg shrink-0">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">«Мені незручно говорити про гроші і “продавати себе”»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Ціна занижена, знижки — «бо шкода клієнта», а питання оплати й скасувань викликає більше тривоги, ніж складний кейс.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Розрахунок ціни від ваших цілей і витрат, робота з грошовими переконаннями, політика оплат і скасувань та сценарій ознайомчої зустрічі без тиску.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg shrink-0">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">«Веду Instagram, але це не приводить записів»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Години на пости й сторіс, лайки від колег — і майже жодного звернення від людей, яким ви насправді можете допомогти.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Контент-стратегія від запитів клієнта, рубрикатор на 3 місяці, психоосвіта як маркетинг і чіткі заклики до дії — замість «постити щодня».
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-2 border-black/10 rounded-[2.5rem] p-8 bg-gray-50 hover:border-black transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-10 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center font-black text-lg shrink-0">✕</span>
+                        <h3 class="text-lg font-black text-gray-900">«Боюся, що реклама — це неетично і непрофесійно»</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+                        Маркетинг асоціюється з гучними обіцянками й маніпуляціями. Хочеться бути помітним, але не стати «інфоциганом» в очах колег.
+                    </p>
+                    <div class="pt-5 border-t border-gray-200">
+                        <div class="flex items-center gap-3 text-black font-extrabold text-sm mb-1">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs">✓</span>
+                            <span>Рішення на курсі:</span>
+                        </div>
+                        <p class="text-gray-800 text-sm font-medium pl-10">
+                            Етичні межі в кожному модулі: що можна казати про результати, як працювати з відгуками і конфіденційністю, як рекламуватися чесно — і при цьому ефективно.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ AUDIENCE ═══════════════════════════════ -->
+    <section id="audience" class="py-24 px-6 md:px-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Для кого цей курс
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Курс для тих, хто вже консультує — або от-от почне</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-[2.5rem] p-8 sm:p-10 border-2 border-black">
+                    <h3 class="text-lg font-black uppercase tracking-wider mb-6">✓ Підійде вам, якщо ви:</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs font-black shrink-0">1</span>
+                            <div>
+                                <span class="font-bold">Психолог або психотерапевт у приватній практиці</span>
+                                <p class="text-gray-500 text-sm mt-0.5">Маєте 0–10 клієнтів на тиждень і хочете стабільного, передбачуваного запису</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs font-black shrink-0">2</span>
+                            <div>
+                                <span class="font-bold">Переходите з найму у приватну практику</span>
+                                <p class="text-gray-500 text-sm mt-0.5">З центру, клініки чи школи — і хочете вийти з правильно вибудуваною системою</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs font-black shrink-0">3</span>
+                            <div>
+                                <span class="font-bold">Випускник курсу консультування</span>
+                                <p class="text-gray-500 text-sm mt-0.5">Навички є — тепер потрібні перші постійні клієнти</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-xl bg-yellow-brand text-black flex items-center justify-center text-xs font-black shrink-0">4</span>
+                            <div>
+                                <span class="font-bold">Досвідчений фахівець, що «застряг» у ціні</span>
+                                <p class="text-gray-500 text-sm mt-0.5">Хочете підняти вартість, запустити групи чи власні продукти</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-900 text-white rounded-[2.5rem] p-8 sm:p-10 flex flex-col">
+                    <h3 class="text-lg font-black uppercase tracking-wider text-gray-300 mb-6">✕ Не підійде, якщо ви:</h3>
+                    <ul class="space-y-4 flex-1">
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Шукаєте «кнопку бабло» і готові обіцяти клієнтам гарантований результат за 3 сесії</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не готові виділяти 4–6 годин на тиждень на заняття і впровадження</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не маєте і не здобуваєте профільної освіти — маркетинг не замінює кваліфікації</p>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-6 border-t border-gray-700">
+                        <button type="button" onclick="openQuestionModal()"
+                            class="w-full flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white px-5 py-3 rounded-xl font-bold text-sm transition-colors border border-white/15">
+                            💬 Не впевнені, чи підходить курс? Запитати автора
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ DELIVERABLES ═══════════════════════════════ -->
+    <section id="result" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Результат курсу
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Не конспекти, а 8 готових інструментів вашої практики</h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">Кожен модуль закінчується практикумом. Ви робите його про свою практику — і отримуєте зворотний зв'язок від автора.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">🎯</div>
+                    <h3 class="font-black mb-2">Позиціонування</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Ніша, портрет клієнта і формула «з чим я допомагаю і чому мені можна довіряти» в одному реченні</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">💰</div>
+                    <h3 class="font-black mb-2">Продуктова лінійка і ціни</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Консультація, пакети, групи — з розрахованою ціною і планом її підвищення</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">📄</div>
+                    <h3 class="font-black mb-2">Правила практики</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Шаблон договору-контракту, політика оплат, скасувань і перенесень</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">🗣️</div>
+                    <h3 class="font-black mb-2">Сценарій першої зустрічі</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Структура ознайомчого дзвінка і відповіді на типові сумніви клієнта — без тиску</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">📱</div>
+                    <h3 class="font-black mb-2">Контент-план на 3 місяці</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Рубрикатор, теми від запитів клієнтів і оформлений профіль у соцмережах</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">🌐</div>
+                    <h3 class="font-black mb-2">Сторінка і Google-профіль</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Посадкова сторінка практики, Google Business Profile і профілі на платформах</p>
+                </div>
+                <div class="deliverable-card bg-gray-50 border-2 border-black/10 rounded-3xl p-6">
+                    <div class="text-3xl mb-4">📊</div>
+                    <h3 class="font-black mb-2">Воронка і таблиця метрик</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Прості CRM і дашборд: звідки клієнти, скільки коштує звернення, скільки залишаються</p>
+                </div>
+                <div class="deliverable-card bg-yellow-brand border-2 border-black rounded-3xl p-6">
+                    <div class="text-3xl mb-4">🗺️</div>
+                    <h3 class="font-black mb-2">План на 90 днів</h3>
+                    <p class="text-black/70 text-sm leading-relaxed">Покроковий план розвитку практики після курсу, захищений на фінальній сесії</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PROGRAM ═══════════════════════════════ -->
+    <section id="program" class="py-24 px-6 md:px-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Навчальний план
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Програма: 4 блоки, 12 модулів</h2>
+                <p class="text-gray-500 max-w-3xl mx-auto text-lg leading-relaxed">
+                    Один модуль на тиждень. Логіка проста: спершу — хто ви і для кого, потім — що і за скільки пропонуєте, далі — як про це дізнаються, і нарешті — як це все тримати в системі.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-10">
+
+                <!-- Block 1 -->
+                <div>
+                    <div class="flex items-center gap-4 mb-5">
+                        <span class="bg-black text-yellow-brand w-14 h-14 rounded-2xl flex items-center justify-center font-black text-xl shrink-0">01</span>
+                        <div>
+                            <h3 class="text-xl font-black">Фундамент: хто ви і для кого</h3>
+                            <p class="text-gray-500 text-sm">Тижні 1–3 • Мислення, ніша, позиціонування</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 1</div>
+                                    <div class="font-black">Психолог як підприємець: гроші, цінність і синдром самозванця</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Чому «хорошого фахівця знайдуть самі» — міф. Грошові переконання помогаючих професій і як вони впливають на ціну та запис. Аудит поточної практики: звідки приходять клієнти, скільки залишаються, скільки ви реально заробляєте за годину.
+                                <div class="mt-3 font-semibold text-black">Практикум: аудит практики і фінансова ціль на рік.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 2</div>
+                                    <div class="font-black">Ніша та ідеальний клієнт</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Ніша через запит і життєву ситуацію клієнта, а не через діагноз чи метод. Як вузька спеціалізація розширює потік клієнтів. Інтерв'ю з клієнтами (з дотриманням конфіденційності), карта шляху клієнта: від першої думки «мені потрібна допомога» до запису.
+                                <div class="mt-3 font-semibold text-black">Практикум: портрет клієнта і карта його шляху.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 3</div>
+                                    <div class="font-black">Позиціонування та унікальна пропозиція</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Як пояснити свій підхід мовою клієнта, без професійного жаргону. Аналіз колег у ніші: чим ви відрізняєтесь. Тон голосу, візуальний стиль, фото. Як говорити про кваліфікацію й досвід чесно та переконливо.
+                                <div class="mt-3 font-semibold text-black">Практикум: формула позиціонування + розбір на стратегічній сесії 1:1.</div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Block 2 -->
+                <div>
+                    <div class="flex items-center gap-4 mb-5">
+                        <span class="bg-black text-yellow-brand w-14 h-14 rounded-2xl flex items-center justify-center font-black text-xl shrink-0">02</span>
+                        <div>
+                            <h3 class="text-xl font-black">Продукт і ціна</h3>
+                            <p class="text-gray-500 text-sm">Тижні 4–6 • Що пропонуєте і за скільки</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 4</div>
+                                    <div class="font-black">Продуктова лінійка практики</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Разова консультація, пакети сесій, групи, вебінари, психоосвітні продукти. Онлайн і офлайн: переваги і обмеження. Як продукти доповнюють один одного і не конкурують з індивідуальною роботою.
+                                <div class="mt-3 font-semibold text-black">Практикум: ваша продуктова лінійка з описом кожного формату.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 5</div>
+                                    <div class="font-black">Ціноутворення і правила практики</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Розрахунок ціни: витрати, податки ФОП, супервізія, особиста терапія, відпустки, бажаний дохід. Як і коли підвищувати ціну для нових і поточних клієнтів. Соціальні місця без шкоди для практики. Договір, політика оплат, скасувань і перенесень.
+                                <div class="mt-3 font-semibold text-black">Практикум: калькулятор ціни і пакет документів практики.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 6</div>
+                                    <div class="font-black">Перша зустріч: від звернення до контракту</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Відповідь на перше повідомлення: швидкість, тон, що писати. Ознайомчий дзвінок: структура, очікування, межі. Робота з сумнівами клієнта («дорого», «подумаю», «а це допоможе?») без маніпуляцій. Коли чесно порадити іншого фахівця.
+                                <div class="mt-3 font-semibold text-black">Практикум: сценарій першого контакту + рольова гра в парах.</div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Block 3 -->
+                <div>
+                    <div class="flex items-center gap-4 mb-5">
+                        <span class="bg-black text-yellow-brand w-14 h-14 rounded-2xl flex items-center justify-center font-black text-xl shrink-0">03</span>
+                        <div>
+                            <h3 class="text-xl font-black">Канали залучення</h3>
+                            <p class="text-gray-500 text-sm">Тижні 7–10 • Як про вас дізнаються</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 7</div>
+                                    <div class="font-black">Особистий бренд і контент у соцмережах</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Instagram, Telegram, Threads, Facebook, YouTube: що обрати під вашу нішу. Психоосвіта як найчесніший маркетинг. Рубрикатор, формати, заклики до дії. Межі самопрезентації: що про себе публікувати, а що — ні; як не вступати в подвійні стосунки в коментарях.
+                                <div class="mt-3 font-semibold text-black">Практикум: контент-план на 3 місяці і оформлення профілю.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 8</div>
+                                    <div class="font-black">Сайт, Google і платформи</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Посадкова сторінка практики: структура, тексти, форма запису — на конструкторах без програміста. Google Business Profile і локальне SEO для офлайн-кабінету. Профілі на платформах і агрегаторах психологів: як виділитися серед сотень анкет.
+                                <div class="mt-3 font-semibold text-black">Практикум: запуск сторінки і Google-профілю + аудит від автора.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 9</div>
+                                    <div class="font-black">Рекомендації, нетворкінг і партнерства</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Найстабільніше джерело клієнтів — колеги та суміжні фахівці: лікарі, психіатри, юристи, HR, освітні заклади. Як вибудувати мережу перенаправлень і бути в ній корисним. Виступи, подкасти, гостьові ефіри, професійні спільноти.
+                                <div class="mt-3 font-semibold text-black">Практикум: карта партнерів і перші 10 контактів.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 10</div>
+                                    <div class="font-black">Платна реклама: Meta і Google</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Коли реклама має сенс, а коли — злив бюджету. Правила рекламних платформ щодо тем здоров'я і психіки. Тестовий бюджет, креативи без «больових» маніпуляцій, налаштування і читання результатів. Коли варто делегувати таргетологу і як поставити йому задачу.
+                                <div class="mt-3 font-semibold text-black">Практикум: тестова рекламна кампанія і розбір результатів.</div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Block 4 -->
+                <div>
+                    <div class="flex items-center gap-4 mb-5">
+                        <span class="bg-black text-yellow-brand w-14 h-14 rounded-2xl flex items-center justify-center font-black text-xl shrink-0">04</span>
+                        <div>
+                            <h3 class="text-xl font-black">Система і масштаб</h3>
+                            <p class="text-gray-500 text-sm">Тижні 11–12 • Як це все втримати</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 11</div>
+                                    <div class="font-black">Воронка, CRM і метрики практики</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Шлях клієнта як воронка: звернення → ознайомча зустріч → перша сесія → тривала робота. Прості інструменти запису, нагадувань і оплат. Метрики, які варто рахувати психологу: вартість звернення, конверсія, середня тривалість роботи, завантаженість. Захист персональних даних клієнтів.
+                                <div class="mt-3 font-semibold text-black">Практикум: CRM-таблиця і дашборд метрик вашої практики.</div>
+                            </div>
+                        </details>
+                        <details class="module-item">
+                            <summary class="flex items-center justify-between gap-4 p-5">
+                                <div>
+                                    <div class="text-[11px] font-black uppercase tracking-widest text-gray-400 mb-1">Модуль 12</div>
+                                    <div class="font-black">Масштабування і профілактика вигорання</div>
+                                </div>
+                                <span class="module-icon text-2xl font-black shrink-0">+</span>
+                            </summary>
+                            <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">
+                                Скільки клієнтів на тиждень — забагато. Групи, власні курси, команда, кабінет у суборенду. Що делегувати першим. Маркетинг, який не з'їдає вечори. Підсумки: захист плану розвитку практики на 90 днів.
+                                <div class="mt-3 font-semibold text-black">Практикум: план на 90 днів + фінальна стратегічна сесія 1:1.</div>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="mt-6 p-6 rounded-3xl bg-yellow-brand border-2 border-black">
+                        <div class="font-black mb-1">+ Бонус: розбір ваших матеріалів</div>
+                        <p class="text-sm text-black/80">Протягом курсу автор особисто переглядає ваш профіль, сторінку і рекламні креативи та дає письмовий фідбек.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-16 p-8 sm:p-10 rounded-[2.5rem] bg-black text-white flex flex-col md:flex-row items-center justify-between gap-8">
+                <div>
+                    <span class="bg-yellow-brand text-black text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">Маєте питання щодо програми?</span>
+                    <h3 class="text-2xl font-black mt-3 mb-2">Розкажіть про свою практику — підкажемо, чи дасть курс результат саме вам</h3>
+                    <p class="text-gray-400 text-sm max-w-xl">Автор відповідає особисто, зазвичай протягом доби.</p>
+                </div>
+                <button type="button" onclick="openQuestionModal()"
+                    class="inline-flex items-center justify-center gap-2 bg-yellow-brand text-black px-8 py-4 rounded-2xl font-black text-base btn-hover shrink-0">
+                    💬 Задати питання автору
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ FORMAT ═══════════════════════════════ -->
+    <section id="format" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Як проходить навчання
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Тиждень на курсі: теорія → впровадження → зворотний зв'язок</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="border-2 border-black/10 rounded-[2rem] p-7 hover:border-black transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-brand flex items-center justify-center text-2xl mb-5">🎥</div>
+                    <h3 class="font-black text-lg mb-2">Живе заняття в Zoom</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Раз на тиждень, у вечірній час, 2 години: розбір теми, приклади і розбір кейсів учасників. Усі записи — у вашому доступі.</p>
+                </div>
+                <div class="border-2 border-black/10 rounded-[2rem] p-7 hover:border-black transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-brand flex items-center justify-center text-2xl mb-5">🛠️</div>
+                    <h3 class="font-black text-lg mb-2">Практикум про вашу практику</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Завдання, яке ви виконуєте на реальних матеріалах — і в кінці курсу маєте готову систему, а не конспект.</p>
+                </div>
+                <div class="border-2 border-black/10 rounded-[2rem] p-7 hover:border-black transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-brand flex items-center justify-center text-2xl mb-5">👤</div>
+                    <h3 class="font-black text-lg mb-2">3 стратегічні сесії 1:1</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">На старті, в середині і наприкінці курсу — індивідуальна робота з автором над позиціонуванням і планом.</p>
+                </div>
+                <div class="border-2 border-black/10 rounded-[2rem] p-7 hover:border-black transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-brand flex items-center justify-center text-2xl mb-5">💬</div>
+                    <h3 class="font-black text-lg mb-2">Закрита спільнота</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Telegram-чат потоку: питання між заняттями, обмін досвідом, взаємні рекомендації та перенаправлення клієнтів.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ ETHICS ═══════════════════════════════ -->
+    <section id="ethics" class="py-20 px-6 md:px-12 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="text-4xl shrink-0">⚖️</div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-black">Маркетинг, за який не соромно перед колегами</h2>
+                    <p class="text-gray-400 mt-1">Психолог працює з довірою. Тому етика на курсі — не окрема лекція, а рамка кожного модуля</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-800 rounded-3xl p-8 border border-gray-700">
+                    <h3 class="text-lg font-black uppercase tracking-wider text-yellow-brand mb-6">Чого вчимо</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <p class="text-gray-300 text-sm leading-relaxed"><strong class="text-white">Чесно говорити про кваліфікацію</strong> — освіта, підходи, досвід, супервізія — без перебільшень</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <p class="text-gray-300 text-sm leading-relaxed"><strong class="text-white">Психоосвіта замість залякування</strong> — контент, який допомагає людині ще до того, як вона до вас записалась</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <p class="text-gray-300 text-sm leading-relaxed"><strong class="text-white">Захищати конфіденційність</strong> — у кейсах, відгуках, сторіс і даних клієнтів у CRM</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-yellow-brand font-black text-lg shrink-0 mt-0.5">✓</span>
+                            <p class="text-gray-300 text-sm leading-relaxed"><strong class="text-white">Перенаправляти, коли запит не ваш</strong> — і вибудовувати на цьому довіру колег та клієнтів</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-800 rounded-3xl p-8 border border-gray-700">
+                    <h3 class="text-lg font-black uppercase tracking-wider text-gray-300 mb-6">Чого не робимо</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не обіцяємо клієнтам гарантованих результатів і термінів «позбавлення від тривоги за 5 сесій»</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не використовуємо історії та відгуки клієнтів без явної згоди і так, що їх можна впізнати</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не тиснемо на біль, сором і страх у рекламі, не створюємо штучного дефіциту для клієнтів</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-black text-lg shrink-0 mt-0.5">✕</span>
+                            <p class="text-gray-300 text-sm leading-relaxed">Не «ставимо діагнози» в коментарях і директі та не консультуємо в соцмережах</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ AUTHOR ═══════════════════════════════ -->
+    <section id="author" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative flex justify-center md:justify-start">
+                <div class="relative w-full max-w-md">
+                    <div class="rounded-[3rem] overflow-hidden aspect-[4/5] bg-gray-100 border-4 border-black">
+                        <img src="photo.jpg" alt="Валерій Андросов — автор курсу" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 w-full h-full bg-yellow-brand rounded-[3rem] -z-10"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="bg-black text-white inline-block px-4 py-1 rounded-full text-xs font-black mb-6 tracking-widest uppercase">
+                    Автор курсу
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-6 leading-tight">Валерій Андросов</h2>
+                <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                    Психолог-консультант із <strong>10-річним досвідом приватної практики</strong>, супервізор і керівник медичного центру <strong>Mental Clinic</strong>.
+                    Пройшов шлях від першого клієнта до власного центру і команди фахівців — і знає маркетинг практики не з підручників, а з власних помилок, бюджетів і результатів.
+                </p>
+                <p class="text-gray-600 text-base leading-relaxed mb-8">
+                    «Я бачу десятки сильних психологів, які роками працюють за безцінь або сидять без запису — не тому, що погано консультують, а тому, що їх ніхто не вчив будувати практику. Цей курс — про те, як стати помітним і залишитися професіоналом.»
+                </p>
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="bg-yellow-brand text-black px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider">10 років приватної практики</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Керівник МЦ "Mental Clinic"</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Автор «Школи психологічного консультування»</span>
+                    <span class="bg-gray-100 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold">Член Української Спілки Психотерапевтів (УСП)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PRICING ═══════════════════════════════ -->
+    <section id="price" class="py-24 px-6 md:px-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Інвестиція у вашу практику
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Вартість участі</h2>
+                <p class="text-gray-500 text-lg">Один тариф — повна участь з індивідуальною роботою</p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8 items-stretch max-w-5xl mx-auto">
+
+                <div class="lg:col-span-3 bg-white border-4 border-black p-8 sm:p-10 rounded-[2.5rem] flex flex-col shadow-xl">
+                    <div class="mb-auto">
+                        <div class="flex justify-between items-start mb-4 gap-4">
+                            <h3 class="text-2xl font-black italic">Маркетинг для психологів</h3>
+                            <div class="bg-yellow-brand text-black text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider shrink-0">
+                                До 15 місць
+                            </div>
+                        </div>
+                        <div class="text-4xl sm:text-5xl font-black mb-6">50 500 <span class="text-xl font-bold">грн</span></div>
+
+                        <ul class="space-y-3.5 mb-8 text-sm">
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> 12 живих занять у Zoom + записи</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> 12 практикумів з перевіркою і зворотним зв'язком</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> 3 індивідуальні стратегічні сесії з автором</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> Аудит вашого профілю, сторінки і реклами</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> Шаблони: договір, політика оплат, CRM, дашборд метрик, калькулятор ціни</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> Закрита спільнота потоку в Telegram</li>
+                            <li class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span> Сертифікат про проходження курсу</li>
+                        </ul>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="#register"
+                            class="flex-1 py-4 bg-yellow-brand text-black font-black rounded-2xl text-center btn-hover text-base uppercase tracking-wider">
+                            Забронювати місце
+                        </a>
+                        <button type="button" onclick="openInstallmentModal()"
+                            class="flex-1 py-4 bg-black text-white font-black rounded-2xl text-center btn-hover text-sm uppercase tracking-wider">
+                            Запитати про оплату частинами
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 bg-black text-white p-8 sm:p-10 rounded-[2.5rem] flex flex-col">
+                    <div class="text-[11px] font-black uppercase tracking-widest text-yellow-brand mb-4">Простий розрахунок</div>
+                    <h3 class="text-xl font-black mb-4">Скільки коштує один постійний клієнт?</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        Клієнт, який ходить щотижня протягом 6 місяців за ціною 1 500 грн за сесію, — це близько <strong class="text-yellow-brand">36 000 грн</strong> доходу практики.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        Тобто курс окупається двома такими клієнтами — а система залучення залишається з вами надовго.
+                    </p>
+                    <p class="text-gray-500 text-xs leading-relaxed mt-auto pt-6 border-t border-white/10">
+                        Ми чесно не гарантуємо кількість клієнтів: результат залежить від вашої ніші, міста і того, скільки ви впроваджуєте. Ми гарантуємо систему, інструменти і особистий зворотний зв'язок.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ FAQ ═══════════════════════════════ -->
+    <section id="faq" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-black text-white px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Часті запитання
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight">Відповіді на запитання</h2>
+            </div>
+
+            <div class="space-y-3" id="faq-list">
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Скільки часу на тиждень потрібно?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Закладайте 4–6 годин: 2 години — живе заняття (або запис), решта — практикум про вашу практику. Курс розрахований на людей, які паралельно консультують, тому заняття проходять увечері, а дедлайни практикумів — гнучкі.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>У мене ще немає клієнтів. Курс мені підійде?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Так, якщо ви вже маєте або завершуєте профільну освіту і готові консультувати. Стартувати практику одразу з правильною нішею, ціною і правилами набагато простіше, ніж потім переробляти. Якщо ж ви тільки вчитеся консультувати — почніть з нашого <a href="/" class="font-bold underline hover:text-black">курсу психологічного консультування</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Чи треба мені вести Instagram, якщо я цього не хочу?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Ні. Соцмережі — лише один із каналів. Для багатьох психологів краще працюють рекомендації колег і лікарів, Google-профіль, платформи чи виступи. На курсі ви оберете 2–3 канали, які відповідають вашій ніші та характеру, а не тим, що «модно».
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Потрібен бюджет на рекламу?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Ні, більшість інструментів курсу безкоштовні або майже безкоштовні: позиціонування, контент, Google-профіль, партнерства. У модулі про рекламу ви за бажанням запустите тестову кампанію з невеликим бюджетом, який визначите самі.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Чи можна оплатити частинами?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Так. Залиште заявку через кнопку «Запитати про оплату частинами» в блоці вартості — ми зв'яжемося і підберемо зручний графік платежів.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white border-2 border-gray-100 rounded-2xl overflow-hidden hover:border-black transition-colors">
+                    <button class="faq-trigger w-full flex justify-between items-center p-6 text-left font-bold text-base md:text-lg" aria-expanded="false">
+                        <span>Що, якщо я пропущу заняття?</span>
+                        <span class="faq-icon text-2xl font-black shrink-0 ml-4 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body max-h-0 overflow-hidden">
+                        <p class="px-6 pb-6 text-gray-600 leading-relaxed text-sm">
+                            Кожне заняття записується і з'являється в закритому каналі протягом доби. Практикум можна здати пізніше, а питання поставити в чаті потоку або на найближчому занятті.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ REGISTER FORM ═══════════════════════════════ -->
+    <section id="register" class="py-24 px-6 md:px-12 bg-gray-50 relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <div class="inline-block bg-yellow-brand text-black px-4 py-1 rounded-full text-xs font-black mb-4 tracking-widest uppercase">
+                    Реєстрація на перший потік
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-black mb-3">Забронюйте місце в групі</h2>
+                <p class="text-gray-500">Залиште контакти — ми зв'яжемося, щоб познайомитися з вашою практикою, відповісти на питання і підтвердити участь.</p>
+            </div>
+
+            <form id="lead-form" class="space-y-6" novalidate>
+                <input type="hidden" name="course" value="marketing">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-wider mb-2" for="lf-name">Ваше Ім'я</label>
+                        <input id="lf-name" name="name" type="text" placeholder="Наприклад, Олена" required autocomplete="name"
+                            class="w-full p-4 border-2 border-black rounded-2xl bg-white focus:bg-yellow-brand/5 outline-none transition-all text-base">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-wider mb-2" for="lf-phone">Номер телефону</label>
+                        <input id="lf-phone" name="phone" type="tel" placeholder="+380" required autocomplete="tel"
+                            class="w-full p-4 border-2 border-black rounded-2xl bg-white focus:bg-yellow-brand/5 outline-none transition-all text-base">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-black uppercase tracking-wider mb-2" for="lf-tg">Нік у Telegram</label>
+                    <input id="lf-tg" name="telegram" type="text" placeholder="@your_handle" required
+                        class="w-full p-4 border-2 border-black rounded-2xl bg-white focus:bg-yellow-brand/5 outline-none transition-all text-base">
+                </div>
+
+                <button id="submit-btn" type="submit"
+                    class="w-full py-5 bg-black text-white text-lg font-black rounded-[2rem] btn-hover shadow-xl uppercase tracking-wider disabled:opacity-60 disabled:cursor-not-allowed">
+                    Забронювати місце
+                </button>
+                <p class="text-xs text-gray-400 text-center">
+                    Натискаючи кнопку, ви погоджуєтесь з <a href="/privacy.html" class="underline hover:text-black">політикою конфіденційності</a>.
+                </p>
+                <p id="form-error" class="hidden text-red-600 text-sm font-semibold text-center"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════ SUCCESS MODAL ═══════════════════════════════ -->
+    <div id="success-message"
+        class="hidden fixed inset-0 flex items-center justify-center z-[200] bg-black/80 backdrop-blur-md">
+        <div class="bg-yellow-brand p-10 rounded-[3rem] text-center max-w-md mx-4 border-4 border-black shadow-2xl">
+            <div class="text-6xl mb-4">🚀</div>
+            <h3 class="text-3xl font-black mb-3">Дякуємо!</h3>
+            <p class="font-bold mb-6 text-gray-900 leading-relaxed">
+                Заявку прийнято. Ми зв'яжемося з вами в Telegram або телефоном протягом доби, щоб підтвердити участь і відповісти на питання.
+            </p>
+            <button onclick="closeSuccess()"
+                class="bg-black text-white px-8 py-4 rounded-2xl font-black text-base uppercase tracking-wider hover:bg-gray-800 transition-colors shadow-lg">
+                Закрити
+            </button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════ INSTALLMENT MODAL ═══════════════════════════════ -->
+    <div id="installment-modal"
+        class="hidden fixed inset-0 flex items-center justify-center z-[150] bg-black/80 backdrop-blur-md">
+        <div class="bg-yellow-brand p-8 md:p-10 rounded-[3rem] max-w-sm w-full mx-4 relative border-4 border-black">
+            <button onclick="closeInstallmentModal()" aria-label="Закрити"
+                class="absolute top-5 right-5 bg-black/10 hover:bg-black/20 text-black w-9 h-9 rounded-full font-black text-xl flex items-center justify-center transition-colors">×</button>
+            <h3 class="text-2xl font-black mb-2">Оплата частинами</h3>
+            <p class="text-sm font-semibold mb-6 opacity-80">Залиште контакти — зв'яжемося і підберемо зручний графік платежів.</p>
+            <form id="installment-form" class="space-y-4" novalidate>
+                <input type="hidden" name="course" value="marketing">
+                <div>
+                    <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Ім'я</label>
+                    <input name="name" type="text" placeholder="Ваше ім'я" required
+                        class="w-full p-3.5 border-2 border-black rounded-2xl bg-white focus:bg-yellow-50 outline-none transition-all text-base">
+                </div>
+                <div>
+                    <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Телефон</label>
+                    <input name="phone" type="tel" placeholder="+380" required
+                        class="w-full p-3.5 border-2 border-black rounded-2xl bg-white focus:bg-yellow-50 outline-none transition-all text-base">
+                </div>
+                <div>
+                    <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Нік у Telegram</label>
+                    <input name="telegram" type="text" placeholder="@your_handle" required
+                        class="w-full p-3.5 border-2 border-black rounded-2xl bg-white focus:bg-yellow-50 outline-none transition-all text-base">
+                </div>
+                <button id="installment-btn" type="submit"
+                    class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 text-sm uppercase tracking-wider">
+                    Відправити заявку
+                </button>
+                <p id="installment-error" class="hidden text-red-800 text-sm font-semibold text-center"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════ QUESTION MODAL ═══════════════════════════════ -->
+    <div id="question-modal"
+        class="hidden fixed inset-0 flex items-center justify-center z-[150] bg-black/80 backdrop-blur-md">
+        <div class="bg-white p-8 md:p-10 rounded-[3rem] max-w-md w-full mx-4 relative border-4 border-black">
+            <button onclick="closeQuestionModal()" aria-label="Закрити"
+                class="absolute top-5 right-5 bg-gray-100 hover:bg-gray-200 text-black w-9 h-9 rounded-full font-black text-xl flex items-center justify-center transition-colors">×</button>
+            <div id="question-form-state">
+                <h3 class="text-2xl font-black mb-1">Задати питання автору</h3>
+                <p class="text-sm text-gray-500 font-semibold mb-6">Валерій Андросов відповість особисто.</p>
+                <form id="question-form" class="space-y-4" novalidate>
+                    <input type="hidden" name="course" value="marketing">
+                    <div>
+                        <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Телефон або Telegram</label>
+                        <input name="contact" type="text" placeholder="+380... або @your_handle" required
+                            class="w-full p-3.5 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black uppercase mb-1.5 tracking-wide">Ваше запитання</label>
+                        <textarea name="question" rows="4" placeholder="Розкажіть коротко про свою практику і що хочете змінити..." required
+                            class="w-full p-3.5 border-2 border-black rounded-2xl focus:bg-yellow-brand/5 outline-none transition-all text-base resize-none"></textarea>
+                    </div>
+                    <button id="question-btn" type="submit"
+                        class="w-full py-4 bg-black text-white font-black rounded-2xl btn-hover disabled:opacity-60 text-sm uppercase tracking-wider">
+                        Надіслати питання
+                    </button>
+                    <p id="question-error" class="hidden text-red-600 text-sm font-semibold text-center"></p>
+                </form>
+            </div>
+            <div id="question-success-state" class="hidden text-center py-4">
+                <div class="text-5xl mb-4">✅</div>
+                <h3 class="text-2xl font-black mb-2">Питання надіслано!</h3>
+                <p class="text-gray-600 font-semibold mb-6">Автор відповість особисто протягом 24 годин.</p>
+                <button onclick="closeQuestionModal()"
+                    class="bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition-colors text-sm">
+                    Закрити
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+    <footer class="py-12 px-6 md:px-12 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-3">
+                <img src="logo.svg" alt="ШПК" class="h-8 w-auto">
+                <div class="text-xs font-bold uppercase tracking-widest text-gray-500">© 2026 Школа психологічного консультування. Усі права захищені.</div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-xs font-bold uppercase tracking-wider text-gray-600">
+                <a href="/" class="hover:text-black transition-colors">Курс консультування</a>
+                <a href="/privacy.html" class="hover:text-black transition-colors">Політика конфіденційності</a>
+                <a href="/offer.html" class="hover:text-black transition-colors">Договір публічної оферти</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════ SCRIPTS ═══════════════════════════════ -->
+    <script>
+        // ─── Mobile Menu ─────────────────────────────────────────────────────
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const bars = menuBtn.querySelectorAll('.menu-bar');
+
+        function closeMobileMenu() {
+            mobileMenu.style.maxHeight = '0px';
+            menuBtn.setAttribute('aria-expanded', 'false');
+            bars[0].style.transform = '';
+            bars[1].style.opacity = '1';
+            bars[2].style.transform = '';
+        }
+
+        menuBtn.addEventListener('click', () => {
+            if (menuBtn.getAttribute('aria-expanded') === 'true') {
+                closeMobileMenu();
+            } else {
+                mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
+                menuBtn.setAttribute('aria-expanded', 'true');
+                bars[0].style.transform = 'translateY(5.5px) rotate(45deg)';
+                bars[1].style.opacity = '0';
+                bars[2].style.transform = 'translateY(-5.5px) rotate(-45deg)';
+            }
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link =>
+            link.addEventListener('click', closeMobileMenu)
+        );
+
+        // ─── FAQ Accordion ───────────────────────────────────────────────────
+        document.querySelectorAll('.faq-trigger').forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const item = trigger.closest('.faq-item');
+                const body = item.querySelector('.faq-body');
+                const icon = trigger.querySelector('.faq-icon');
+                const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+                document.querySelectorAll('.faq-item').forEach(other => {
+                    other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+                    other.querySelector('.faq-body').style.maxHeight = '0px';
+                    other.querySelector('.faq-icon').style.transform = '';
+                });
+
+                if (!isOpen) {
+                    trigger.setAttribute('aria-expanded', 'true');
+                    body.style.maxHeight = body.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(45deg)';
+                }
+            });
+        });
+
+        // ─── Shared: lead submission ─────────────────────────────────────────
+        async function postJSON(url, data) {
+            const res = await fetch(url, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+            const json = await res.json().catch(() => ({}));
+            return { ok: res.ok && json.success, error: json.error };
+        }
+
+        function showSuccess() {
+            document.getElementById('success-message').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSuccess() {
+            document.getElementById('success-message').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('success-message').addEventListener('click', function (e) {
+            if (e.target === this) closeSuccess();
+        });
+
+        function bindLeadForm({ formId, btnId, errId, idleLabel, source, onSuccess }) {
+            document.getElementById(formId).addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const form = e.target;
+                const btn = document.getElementById(btnId);
+                const errEl = document.getElementById(errId);
+                const data = Object.fromEntries(new FormData(form).entries());
+                if (source) data.source = source;
+
+                if (!data.name.trim() || !data.phone.trim() || !data.telegram.trim()) {
+                    errEl.textContent = 'Будь ласка, заповніть усі обов\'язкові поля.';
+                    errEl.classList.remove('hidden');
+                    return;
+                }
+                errEl.classList.add('hidden');
+                btn.disabled = true;
+                btn.textContent = 'Надсилаємо...';
+
+                try {
+                    const result = await postJSON('/api/submit', data);
+                    if (result.ok) {
+                        form.reset();
+                        onSuccess();
+                    } else {
+                        errEl.textContent = result.error || 'Сталася помилка при надсиланні. Спробуйте ще раз.';
+                        errEl.classList.remove('hidden');
+                    }
+                } catch {
+                    errEl.textContent = "Помилка з'єднання. Перевірте інтернет та спробуйте ще раз.";
+                    errEl.classList.remove('hidden');
+                } finally {
+                    btn.disabled = false;
+                    btn.textContent = idleLabel;
+                }
+            });
+        }
+
+        bindLeadForm({
+            formId: 'lead-form', btnId: 'submit-btn', errId: 'form-error',
+            idleLabel: 'Забронювати місце',
+            onSuccess: showSuccess
+        });
+
+        bindLeadForm({
+            formId: 'installment-form', btnId: 'installment-btn', errId: 'installment-error',
+            idleLabel: 'Відправити заявку', source: 'installment',
+            onSuccess: () => { closeInstallmentModal(); showSuccess(); }
+        });
+
+        // ─── Installment Modal ───────────────────────────────────────────────
+        function openInstallmentModal() {
+            document.getElementById('installment-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeInstallmentModal() {
+            document.getElementById('installment-modal').classList.add('hidden');
+            document.getElementById('installment-form').reset();
+            document.getElementById('installment-error').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('installment-modal').addEventListener('click', function (e) {
+            if (e.target === this) closeInstallmentModal();
+        });
+
+        // ─── Question Modal ──────────────────────────────────────────────────
+        function openQuestionModal() {
+            document.getElementById('question-modal').classList.remove('hidden');
+            document.getElementById('question-form-state').classList.remove('hidden');
+            document.getElementById('question-success-state').classList.add('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeQuestionModal() {
+            document.getElementById('question-modal').classList.add('hidden');
+            document.getElementById('question-form').reset();
+            document.getElementById('question-error').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('question-modal').addEventListener('click', function (e) {
+            if (e.target === this) closeQuestionModal();
+        });
+
+        document.getElementById('question-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const btn = document.getElementById('question-btn');
+            const errEl = document.getElementById('question-error');
+            const data = Object.fromEntries(new FormData(form).entries());
+
+            if (!data.contact.trim() || !data.question.trim()) {
+                errEl.textContent = 'Будь ласка, заповніть усі поля.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+            errEl.classList.add('hidden');
+            btn.disabled = true;
+            btn.textContent = 'Надсилаємо...';
+
+            try {
+                const result = await postJSON('/api/question', data);
+                if (result.ok) {
+                    document.getElementById('question-form-state').classList.add('hidden');
+                    document.getElementById('question-success-state').classList.remove('hidden');
+                } else {
+                    errEl.textContent = result.error || 'Помилка надсилання.';
+                    errEl.classList.remove('hidden');
+                }
+            } catch {
+                errEl.textContent = "Помилка з'єднання.";
+                errEl.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Надіслати питання';
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape') return;
+            closeInstallmentModal();
+            closeQuestionModal();
+            closeSuccess();
+        });
+
+        // ─── Input Masks ─────────────────────────────────────────────────────
+        document.querySelectorAll('input[type="tel"]').forEach(input => {
+            input.addEventListener('input', (e) => {
+                let cursorPosition = e.target.selectionStart;
+                const oldLength = e.target.value.length;
+
+                let x = e.target.value.replace(/\D/g, '');
+                if (x.length > 0 && !x.startsWith('380')) x = '380' + x;
+
+                let formatted = '+';
+                if (x.length > 0) formatted += x.substring(0, 3);
+                if (x.length > 3) formatted += ' (' + x.substring(3, 5);
+                if (x.length > 5) formatted += ') ' + x.substring(5, 8);
+                if (x.length > 8) formatted += ' ' + x.substring(8, 10);
+                if (x.length > 10) formatted += ' ' + x.substring(10, 12);
+
+                e.target.value = formatted.substring(0, 19);
+                cursorPosition = cursorPosition + (e.target.value.length - oldLength);
+                e.target.setSelectionRange(cursorPosition, cursorPosition);
+            });
+
+            input.addEventListener('focus', (e) => {
+                if (!e.target.value || e.target.value === '+') e.target.value = '+380 ';
+            });
+        });
+
+        document.querySelectorAll('input[name="telegram"], input[name="contact"]').forEach(input => {
+            input.addEventListener('blur', (e) => {
+                const val = e.target.value.trim();
+                if (val && !val.startsWith('@') && !val.includes('/') && !val.includes('t.me') && !val.startsWith('+') && !/^\d+$/.test(val)) {
+                    e.target.value = '@' + val;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
