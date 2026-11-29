@@ -7,7 +7,7 @@
 ## Стек
 
 - **Frontend:** Static HTML + [Tailwind CSS CDN](https://cdn.tailwindcss.com) — без build step
-- **Backend:** Vercel Serverless Functions (Node 20.x)
+- **Backend:** Vercel Serverless Functions (Node 26.x)
 - **Повідомлення:** Telegram Bot API
 - **Деплой:** [Vercel](https://vercel.com)
 - **Шрифт:** Inter (Google Fonts)
@@ -35,7 +35,7 @@ PsychoSchool/
 │   └── webhook.js          ← POST /api/webhook — Telegram Bot webhook
 ├── .env.local              ← Локальні змінні середовища (не в git)
 ├── vercel.json             ← outputDirectory: "public"
-├── package.json            ← engines: node 20.x
+├── package.json            ← engines: node 26.x
 └── dev.bat                 ← Запуск локального dev-сервера (Windows)
 ```
 
